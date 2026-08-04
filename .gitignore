@@ -1,0 +1,9 @@
+# data: keep only the archived per-window forecasts and result tables
+# ("data/*" rather than "data/" so the un-ignore rules can take effect)
+data/*
+!data/results_extended/
+!data/results_extended/**
+
+__pycache__/
+*.pyc
+.DS_Store
