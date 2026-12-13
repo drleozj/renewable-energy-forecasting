@@ -1,0 +1,10 @@
+model,parameter_count,nominal_millions,release_date,license,license_source,license_checked,parameter_source
+chronos-small,46154240.0,,2024-02-21,Apache-2.0,https://huggingface.co/amazon/chronos-t5-small,2026-12-07,E5 unique-parameter audit / frozen T13 adapter metadata
+chronos-base,201374976.0,,2024-02-21,Apache-2.0,https://huggingface.co/amazon/chronos-t5-base,2026-12-07,E5 unique-parameter audit / frozen T13 adapter metadata
+bolt-small,47718016.0,,2024-11-13,Apache-2.0,https://huggingface.co/amazon/chronos-bolt-small,2026-12-07,E5 unique-parameter audit / frozen T13 adapter metadata
+bolt-base,205292928.0,,2024-11-13,Apache-2.0,https://huggingface.co/amazon/chronos-bolt-base,2026-12-07,E5 unique-parameter audit / frozen T13 adapter metadata
+timesfm25,,200.0,2025-09-15,Apache-2.0,https://huggingface.co/google/timesfm-2.5-200m-pytorch,2026-12-07,published TimesFM model label
+chronos2,119477664.0,,2025-10-30,Apache-2.0,https://huggingface.co/amazon/chronos-2,2026-12-07,E5 unique-parameter audit / frozen T13 adapter metadata
+tirex,35291200.0,,2025-05-29,NXAI Community,https://huggingface.co/NX-AI/TiRex,2026-12-07,E5 unique-parameter audit / frozen T13 adapter metadata
+moirai-small,13827528.0,,2024-06-14,CC-BY-NC-4.0,https://huggingface.co/Salesforce/moirai-1.1-R-small,2026-12-07,E5 unique-parameter audit / frozen T13 adapter metadata
+moirai-base,91357728.0,,2024-06-14,CC-BY-NC-4.0,https://huggingface.co/Salesforce/moirai-1.1-R-base,2026-12-07,E5 unique-parameter audit / frozen T13 adapter metadata

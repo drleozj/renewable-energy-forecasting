@@ -1,0 +1,27 @@
+{
+  "forecast-gpu-1.zip": {
+    "sha256": "95c4d7b8eb4d499518b61d88c5c1f2cd0fe39e1c69574c121a8bcb2d119b77a9",
+    "bytes": 541455826,
+    "files": 16906
+  },
+  "forecast-gpu-2.zip": {
+    "sha256": "51952b35ef66d8c757fc396aaa81c451abc771cbc6a521294415c5592adac3fd",
+    "bytes": 540702338,
+    "files": 14710
+  },
+  "forecast-gpu-3.zip": {
+    "sha256": "56499fadc1b628a55e06feb0d966622e8c504d5fadbe01033f4ff7c66d1fd179",
+    "bytes": 540915330,
+    "files": 14716
+  },
+  "forecast-gpu-4.zip": {
+    "sha256": "85c4d003f07ee01b90e548f445c25f44e925176bc07f19d45e48a6b392b2e4f7",
+    "bytes": 149464507,
+    "files": 7460
+  },
+  "forecast-arrays.zip": {
+    "sha256": "bd5eb1972f7863be08215e9dc3346eddb437c3ed899e892e425f5b62fc973132",
+    "bytes": 82975196,
+    "files": 399
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-06T03:06:10.443796+00:00",
+  "jobs": [
+    {
+      "id": "point__solar__2024",
+      "domain": "point",
+      "series": "solar",
+      "year": 2024,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__solar__2024.npz",
+      "sha256": "a8bf6f1761849c8fd5ea5f6e0294164796dde498821f523cfbe2881c4769a366",
+      "n_windows": 366
+    },
+    {
+      "id": "point__solar__2025",
+      "domain": "point",
+      "series": "solar",
+      "year": 2025,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__solar__2025.npz",
+      "sha256": "255374447e61748b2a5d49e64e067872ecd534494fa575b6114b2e1e266528f5",
+      "n_windows": 364
+    },
+    {
+      "id": "point__wind__2024",
+      "domain": "point",
+      "series": "wind",
+      "year": 2024,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__wind__2024.npz",
+      "sha256": "3be10cd4ef7b026a62e56d67346a058a5492aa244f199ae45defa715a21e35af",
+      "n_windows": 366
+    },
+    {
+      "id": "point__wind__2025",
+      "domain": "point",
+      "series": "wind",
+      "year": 2025,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__wind__2025.npz",
+      "sha256": "de5c52f0b5cc526d54e4f1b7d9d15bfe22320f2667f714434402fb7b4c0ab696",
+      "n_windows": 364
+    },
+    {
+      "id": "point__wind_total__2024",
+      "domain": "point",
+      "series": "wind_total",
+      "year": 2024,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__wind_total__2024.npz",
+      "sha256": "400512c060b1aebc8e24b3579b9ec13f5f9cabeb74751e629c5b171c15027576",
+      "n_windows": 366
+    },
+    {
+      "id": "point__wind_total__2025",
+      "domain": "point",
+      "series": "wind_total",
+      "year": 2025,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__wind_total__2025.npz",
+      "sha256": "5d77666c6c47fbc69c862ea10a7b4d2d20e2f75c52a53f8661105ba548254ffc",
+      "n_windows": 364
+    },
+    {
+      "id": "point__load__2024",
+      "domain": "point",
+      "series": "load",
+      "year": 2024,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__load__2024.npz",
+      "sha256": "b0871b91ed497f935f0adf95fbed5647b02e9a9b4a7b86a929ea908db82d49e5",
+      "n_windows": 366
+    },
+    {
+      "id": "point__load__2025",
+      "domain": "point",
+      "series": "load",
+      "year": 2025,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__load__2025.npz",
+      "sha256": "d0b79330010f7339d5497931d7d3cdb2e36f25ba141390d5ec27cbed9c8441fa",
+      "n_windows": 364
+    },
+    {
+      "id": "point__aemo_wind__2024",
+      "domain": "point",
+      "series": "aemo_wind",
+      "year": 2024,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__aemo_wind__2024.npz",
+      "sha256": "9bcf2039f8453fa288999caf87e5b70d45f6481767b389db940cc0015c79143d",
+      "n_windows": 366
+    },
+    {
+      "id": "point__aemo_wind__2025",
+      "domain": "point",
+      "series": "aemo_wind",
+      "year": 2025,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__aemo_wind__2025.npz",
+      "sha256": "516a9568d9506f134ca77e8ee434422ab306e30fd8ed57afba6adcf0a1c7bc7b",
+      "n_windows": 365
+    },
+    {
+      "id": "point__dkasc_solar__2025",
+      "domain": "point",
+      "series": "dkasc_solar",
+      "year": 2025,
+      "zone": 0,
+      "npz": "revision/results/p2/full/input/point__dkasc_solar__2025.npz",
+      "sha256": "53b59b6eacfe97eaf35e0140e841f5df4de85251ae8df0192942c3dd99ee5809",
+      "n_windows": 365
+    },
+    {
+      "id": "gefcom__wind__zone1",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 1,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone1.npz",
+      "sha256": "2134a4b8437fc9071af7c8ef9fd06fffbd51ff9fd73e827e98d7ede0cbbe6ce9",
+      "n_windows": 22
+    },
+    {
+      "id": "gefcom__wind__zone2",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 2,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone2.npz",
+      "sha256": "9c8766e51884d74c6c4c750093b72d693320bc42f1079027d6e1942f607409dd",
+      "n_windows": 26
+    },
+    {
+      "id": "gefcom__wind__zone3",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 3,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone3.npz",
+      "sha256": "cc307bbab527d42d74974775ff089dc0637fd53a9bc747e04da29e42685ca824",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__wind__zone4",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 4,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone4.npz",
+      "sha256": "9d7b0d3bcb0f9e775646a0cd914e1e98a41181d5bf98680f24400d4070654eb0",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__wind__zone5",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 5,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone5.npz",
+      "sha256": "548247e487ecdc40b3d4dd7927e20d0d935e36128f49eda188cdda497f06e7fd",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__wind__zone6",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 6,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone6.npz",
+      "sha256": "6ee691e72989d4e8598192868fa9d54df6ac5262a8b6fbf1f7a304d636d55648",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__wind__zone7",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 7,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone7.npz",
+      "sha256": "abcaa334002f00f6c45b11789d5c604338a6ac04f791b6cc7d6bcc711c9df0ef",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__wind__zone8",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 8,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone8.npz",
+      "sha256": "89601b021d8f9df3822be43ca0c049d06e347e52a8c824a4569819092c78adf0",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__wind__zone9",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 9,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone9.npz",
+      "sha256": "b58e5550517aff14bf5dfd8610fd8cfada704e58649c20213cfb96a9ca051a2b",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__wind__zone10",
+      "domain": "gefcom",
+      "series": "wind",
+      "year": 0,
+      "zone": 10,
+      "npz": "revision/results/p2/full/input/gefcom__wind__zone10.npz",
+      "sha256": "7dea5c6daaf6775526bc033e29dc30b0e247c23b2896e1bcee7d6084d006fe58",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__solar__zone1",
+      "domain": "gefcom",
+      "series": "solar",
+      "year": 0,
+      "zone": 1,
+      "npz": "revision/results/p2/full/input/gefcom__solar__zone1.npz",
+      "sha256": "2a64f9804de0d30803e114095c7c21da41e92557fc3fce929a76fecb0733be10",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__solar__zone2",
+      "domain": "gefcom",
+      "series": "solar",
+      "year": 0,
+      "zone": 2,
+      "npz": "revision/results/p2/full/input/gefcom__solar__zone2.npz",
+      "sha256": "c386f8f711f113f0181c30d0a8ed572b5dcfedaf062ccf9e0ec41c83c74c921b",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__solar__zone3",
+      "domain": "gefcom",
+      "series": "solar",
+      "year": 0,
+      "zone": 3,
+      "npz": "revision/results/p2/full/input/gefcom__solar__zone3.npz",
+      "sha256": "da56c94c09561f83aab7977f3a14413b6411fb3d61e53ee74725d93f7b39b05c",
+      "n_windows": 30
+    },
+    {
+      "id": "gefcom__load__zone1",
+      "domain": "gefcom",
+      "series": "load",
+      "year": 0,
+      "zone": 1,
+      "npz": "revision/results/p2/full/input/gefcom__load__zone1.npz",
+      "sha256": "1b5e9edca15629ebee8ca2cb9da8d9f3ad0c2bfb79b7e514746e4eae9d0ea276",
+      "n_windows": 31
+    },
+    {
+      "id": "gefcom__price__zone1",
+      "domain": "gefcom",
+      "series": "price",
+      "year": 0,
+      "zone": 1,
+      "npz": "revision/results/p2/full/input/gefcom__price__zone1.npz",
+      "sha256": "f13f856ca5ff21601d01d580bcc3dcf7971dd6df8fdbaabfe30272ee4bdee780",
+      "n_windows": 31
+    }
+  ],
+  "protocol": {
+    "context": 168,
+    "horizon": 24,
+    "univariate": true,
+    "covariates": false,
+    "finetuning": false,
+    "batch_size": 1,
+    "point_samples": 20,
+    "probability_samples": 500,
+    "quantiles": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "moirai_seeds": [
+      42,
+      1,
+      2,
+      3,
+      4
+    ],
+    "determinism_seeds": [
+      42,
+      1
+    ],
+    "point_seed_scope": "series/year",
+    "gefcom_seed_scope": "track; continuous across zones",
+    "seed_reset": "after model initialization",
+    "point_postprocess": "nonnegative, then solar hours zero on all seven context days",
+    "probability_postprocess": "original nonnegative rule for every track; solar nighttime mask",
+    "persistence": "unchanged common.persistence_forecast (unclipped); archived alias differences remain separately identified"
+  },
+  "point_windows": 4016,
+  "gefcom_windows": 440,
+  "source_sha256": {
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/common.py": "158c3b9f5969c81a2167faf2621e4ca0a4fe87285505cc8b3652e21ddf304206",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/run_chronos_elia.py": "16873c115936c8db4251de46d297302cbbce62de705374a847914d5b11cdd6f8",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/run_gefcom_tsfm.py": "95412ef487bef07d6e74df08ae6eaca5509b3148f4fe70554de58ec4cafe2aa5",
+    "IJEPES/orginal/code/data/processed/gefcom/gefcom_meta.json": "a0ba0a3597a40044f04182598d2bf0a958fde6aded29fedad188720e04786b1b",
+    "IJEPES/orginal/code/data/processed/elia_solar_hourly.csv": "fbbf2c5d9f7e618a812982c9e68940ca981b24826a39d0f1f87dbd98cc9321b5",
+    "IJEPES/orginal/code/data/processed/elia_wind_hourly.csv": "5f638b375cdc8001acdf42cedf3d20b219ae88d0a1ec9a46c8b743302e6fd6fc",
+    "IJEPES/orginal/code/data/processed/elia_wind_total_hourly.csv": "071713fc05f50742193a0fc1e0078c82307f2120d358a655f6776d7a6e5c19f9",
+    "IJEPES/orginal/code/data/processed/elia_load_hourly.csv": "dfbba690341b978a69df652b3dca7692ab53115ff8059b2f6fb48de42090a0ef",
+    "IJEPES/orginal/code/data/processed/aemo_wind_hourly.csv": "951dbffa931315c84f877ff0cfa113252b8fdabb0cebeec8ef79a1e823f331dc",
+    "IJEPES/orginal/code/data/processed/dkasc_solar_hourly.csv": "c11927f1420a7241cac6f86eaa03a96c7d005fea6c60d652761244c3bc3fe137",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone1.csv": "9c31e81a281107950b74e913d66bc11e3b8a7368997f5e0b37d42df2774a63d7",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone2.csv": "378d01f4975ac8b33bf2a5f87a2251ecd8ab2c2299af8afce3c104e81dff9784",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone3.csv": "7c0d26e7a81cd60887a9a724832f090bae184171ed0d5a9c83dc7eb21b120452",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone4.csv": "1d6fe32d204c74344dfc00ec1140ff1084b4db4b22abc5c8955befbe07a7125a",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone5.csv": "53c8fb5a4b626a7d4214960b93e554cdee2f6f4d96ae9ccc3b4c5fc81c928dff",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone6.csv": "600aa01264bbe5268aabc4325c139975d44242ab7a4ab528a7687160df70f073",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone7.csv": "985382188d3fdcf4922a4e2aa71b70bd034633beeb68d74750d5ecd89411e217",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone8.csv": "fdc471350c6d96955c5dab4540c15ade92457427845b17eb8276acd0a101f012",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone9.csv": "4df80b21d0119c682e441d8f8ec738ca8e320445312942b523a0ba42724e4a0f",
+    "IJEPES/orginal/code/data/processed/gefcom/wind_zone10.csv": "169e91fc568754a2d89c160534f4fd1d83a6b46830bf0f79ca275af44a485dfa",
+    "IJEPES/orginal/code/data/processed/gefcom/solar_zone1.csv": "94547529d6940972d06545e993f0c78552c14a084553b4031b90fb6d889af4d9",
+    "IJEPES/orginal/code/data/processed/gefcom/solar_zone2.csv": "050b93e4a294c135f049b1220aec7492dd8b30f210a63ff03bdfaf276e802861",
+    "IJEPES/orginal/code/data/processed/gefcom/solar_zone3.csv": "24f3880e16a680228651e02e58290c611fd0d8cb1611a86abe4cda03c4828c36",
+    "IJEPES/orginal/code/data/processed/gefcom/load_zone1.csv": "65fd8958fb5fb84cc91f2c7a6a6b7ab1e60cd0daea75a863e29049c31c746205",
+    "IJEPES/orginal/code/data/processed/gefcom/price_zone1.csv": "789702bd353d71b3802784007faaad0a86315f5bb64b52a9becbc390ece4567b"
+  },
+  "manuscript_sha256": "13eae5dd5eb7ea6aef2bd54a8b55a64def1bd536d9fcb2631a0400a98bd75e88",
+  "determinism_selection": "Midpoint of all 26 original jobs + last 2025 window for four Elia series; 15 point + 15 GEFCom.",
+  "determinism_input_sha256": "3d47399597cebde43287414256c1e813973bd3d85c408cac9583178ea58f5f59"
+}

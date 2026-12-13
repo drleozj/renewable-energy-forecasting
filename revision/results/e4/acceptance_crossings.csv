@@ -1,0 +1,9 @@
+series,year,crossing_train_len,crossing_months,n_complete_lengths,all_five_lengths_complete,crossing_status,three_year_five_seed_complete,three_year_all_seeds_better,three_year_all_seeds_dm_significant
+load,2024,not_observed,,5,True,complete_grid,True,False,False
+load,2025,not_observed,,5,True,complete_grid,True,False,False
+solar,2024,not_observed,,5,True,complete_grid,True,False,False
+solar,2025,not_observed,,5,True,complete_grid,True,False,False
+wind,2024,3m,3.0,5,True,complete_grid,True,True,True
+wind,2025,3m,3.0,5,True,complete_grid,True,True,True
+wind_total,2024,3m,3.0,5,True,complete_grid,True,True,True
+wind_total,2025,6m,6.0,5,True,complete_grid,True,True,False

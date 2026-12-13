@@ -1,0 +1,12 @@
+{
+  "model": "moirai-base",
+  "n_days": 30,
+  "num_samples": 500,
+  "pinball_99": 0.017900013479023175,
+  "pinball_dec": 0.019284160998411935,
+  "pinball_dec_baseline": 0.020629766394262013,
+  "pinball_skill": 0.06522640005387292,
+  "sec_per_window": 0.48958248425818357,
+  "track": "solar",
+  "zone": 2
+}

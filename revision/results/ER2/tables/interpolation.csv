@@ -1,0 +1,12 @@
+series,year,n_days,interpolated_history_windows,interpolated_target_windows,cross_midnight_windows,cross_midnight_values,unique_imputed_hours,imputed_timestamps,mstl_cross_midnight_windows,mstl_histories_with_initial_fills,mstl_histories_requiring_local_fill
+aemo_wind,2024,366,0,0,0,0,0,,0,0,0
+aemo_wind,2025,365,0,0,0,0,0,,0,0,0
+dkasc_solar,2025,365,0,0,0,0,0,,0,0,0
+load,2024,366,0,0,0,0,0,,0,0,0
+load,2025,364,0,0,0,0,0,,0,0,0
+solar,2024,366,0,0,0,0,0,,0,0,0
+solar,2025,364,0,0,0,0,0,,0,0,0
+wind,2024,366,0,0,0,0,0,,0,0,0
+wind,2025,364,0,0,0,0,0,,0,0,0
+wind_total,2024,366,0,0,0,0,0,,0,0,0
+wind_total,2025,364,0,0,0,0,0,,0,0,0

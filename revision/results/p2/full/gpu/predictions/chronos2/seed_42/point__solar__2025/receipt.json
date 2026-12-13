@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/point__solar__2025/artifact.npz",
+  "artifact_sha256": "a3c53358c23b86189caf936c4d1578949f714fcf73c4e4b6e275ce562f3f7f07",
+  "completed_at": "2026-12-06T04:52:33.870031+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/chronos2/seed_42/chronos2_solar_2025_raw.csv",
+  "csv_sha256": "0a7d267e1bd4871ac5981ec42d1d81a23c6d0fade016a85748bbf23fa78f012d",
+  "domain": "point",
+  "inference_seconds": 12.85787964501651,
+  "input_sha256": "255374447e61748b2a5d49e64e067872ecd534494fa575b6114b2e1e266528f5",
+  "job_id": "point__solar__2025",
+  "metrics_sha256": "3ab773c41cef6595fc3acec6e86a1a0ab5055230b72235ff80cec1baaeae5bc5",
+  "model": "chronos2",
+  "n_windows": 364,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/protocol.json",
+  "protocol_sha256": "72c6a219cee9e3961525c701c24978969c604f4b7748046732f522229c722d3c",
+  "seed": 42,
+  "series": "solar",
+  "status": "completed",
+  "year": 2025,
+  "zone": 0
+}

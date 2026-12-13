@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/point__wind_total__2025/artifact.npz",
+  "artifact_sha256": "f54bb116a17243228db241bfcef868bd0ca1ac4abc99b49df1d2dce6bfe24770",
+  "completed_at": "2026-12-06T04:57:03.088146+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/chronos2/seed_42/chronos2_wind_total_2025_raw.csv",
+  "csv_sha256": "985384f6002e7b36426b732be23fd2837d8f49c7fd06771d71b6c8e24d536ba1",
+  "domain": "point",
+  "inference_seconds": 12.805231217178516,
+  "input_sha256": "5d77666c6c47fbc69c862ea10a7b4d2d20e2f75c52a53f8661105ba548254ffc",
+  "job_id": "point__wind_total__2025",
+  "metrics_sha256": "6c2c9204c35ed754779f55bd45b4240a22ae959c26d64de4f2a05c0bd350631c",
+  "model": "chronos2",
+  "n_windows": 364,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/protocol.json",
+  "protocol_sha256": "72c6a219cee9e3961525c701c24978969c604f4b7748046732f522229c722d3c",
+  "seed": 42,
+  "series": "wind_total",
+  "status": "completed",
+  "year": 2025,
+  "zone": 0
+}

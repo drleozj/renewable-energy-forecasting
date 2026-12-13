@@ -1,0 +1,9 @@
+series,year,best_tsfm,old_best_mean,old_best_archived,nine_model_crossing,old_five_seed_mean_crossing,old_archived_crossing,changed_vs_old_archived,changed_vs_old_mean,interpretation
+load,2024,bolt-base,bolt-base,bolt-base,not_observed,not_observed,not_observed,False,False,benchmark-selected descriptive threshold; includes an additional complete 2023 validation year; not universal deployment-history requirement
+load,2025,chronos-base,chronos-base,chronos-base,not_observed,not_observed,not_observed,False,False,benchmark-selected descriptive threshold; includes an additional complete 2023 validation year; not universal deployment-history requirement
+solar,2024,bolt-small,bolt-small,bolt-small,not_observed,not_observed,not_observed,False,False,benchmark-selected descriptive threshold; includes an additional complete 2023 validation year; not universal deployment-history requirement
+solar,2025,bolt-base,bolt-base,bolt-base,not_observed,not_observed,not_observed,False,False,benchmark-selected descriptive threshold; includes an additional complete 2023 validation year; not universal deployment-history requirement
+wind,2024,timesfm25,timesfm25,timesfm25,3m,3m,3m,False,False,benchmark-selected descriptive threshold; includes an additional complete 2023 validation year; not universal deployment-history requirement
+wind,2025,tirex,bolt-small,bolt-small,3m,3m,3m,False,False,benchmark-selected descriptive threshold; includes an additional complete 2023 validation year; not universal deployment-history requirement
+wind_total,2024,tirex,timesfm25,timesfm25,3m,3m,3m,False,False,benchmark-selected descriptive threshold; includes an additional complete 2023 validation year; not universal deployment-history requirement
+wind_total,2025,chronos2,timesfm25,timesfm25,1y,6m,6m,True,True,benchmark-selected descriptive threshold; includes an additional complete 2023 validation year; not universal deployment-history requirement

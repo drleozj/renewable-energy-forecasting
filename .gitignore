@@ -1,9 +1,33 @@
-# data: keep only the archived per-window forecasts and result tables
-# ("data/*" rather than "data/" so the un-ignore rules can take effect)
-data/*
-!data/results_extended/
-!data/results_extended/**
-
+# Local recovery/model payloads are intentionally outside this repository tree.
 __pycache__/
 *.pyc
-.DS_Store
+*.lock
+.env
+ssh.txt
+*.pem
+*.key
+id_rsa
+id_ed25519
+github-token.txt
+local_archives/
+fallback_v1/
+revision/manuscript/main.tex
+revision/submission/
+
+github.txt
+*.npz
+*.npy
+*.pt
+*.safetensors
+*.log
+*.zip
+
+.env.*
+*.pfx
+*.p12
+*.ckpt
+*.bin
+*.pth
+revision/reports/
+revision/response/
+revision/manuscript/

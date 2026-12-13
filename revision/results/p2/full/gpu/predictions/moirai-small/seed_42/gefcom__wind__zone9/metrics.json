@@ -1,0 +1,12 @@
+{
+  "model": "moirai-small",
+  "n_days": 30,
+  "num_samples": 500,
+  "pinball_99": 0.07059424319625526,
+  "pinball_dec": 0.07661291763609276,
+  "pinball_dec_baseline": 0.0736417187437685,
+  "pinball_skill": -0.040346680428010595,
+  "sec_per_window": 0.32574186267059607,
+  "track": "wind",
+  "zone": 9
+}

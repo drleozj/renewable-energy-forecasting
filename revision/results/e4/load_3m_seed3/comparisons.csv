@@ -1,0 +1,11 @@
+series,train_len,train_months,seed,year,n_days,reference,is_best_tsfm,lstm_rmse,tsfm_rmse,rmse_difference_lstm_minus_tsfm,skill_difference_lstm_minus_tsfm,dm_stat_lstm_minus_tsfm,dm_p_two_sided,reference_source
+load,3m,3,3,2024,366,bolt-base,True,602.3397295226932,343.2989247365097,259.0408047861835,-0.35701306541370204,10.333480214542675,0.0,IJEPES\orginal\code\data\results_extended\bolt-base_load_2024_raw.csv
+load,3m,3,3,2024,366,bolt-small,False,602.3397295226932,352.59151916723965,249.74821035545358,-0.3442059031363165,9.213282835324346,0.0,IJEPES\orginal\code\data\results_extended\bolt-small_load_2024_raw.csv
+load,3m,3,3,2024,366,chronos-base,False,602.3397295226932,355.04188958161825,247.29783994107498,-0.3408287739857241,9.660917398043772,0.0,IJEPES\orginal\code\data\results_extended\chronos-base_load_2024_raw.csv
+load,3m,3,3,2024,366,timesfm25,False,602.3397295226932,389.612937919558,212.7267916031352,-0.2931825510214282,7.787214786104567,7.172040739078511e-14,IJEPES\orginal\code\data\results_extended\timesfm25_load_2024_raw_ctx168.csv
+load,3m,3,3,2024,366,chronos-small,False,602.3397295226932,400.25200004091397,202.08772948177926,-0.27851967123224886,7.716957913582656,1.1501910535116622e-13,IJEPES\orginal\code\data\results_extended\chronos-small_load_2024_raw.csv
+load,3m,3,3,2025,364,chronos-base,True,638.9193156501083,376.6214490276265,262.29786662248176,-0.3601853425792656,11.20920245278934,0.0,IJEPES\orginal\code\data\results_extended\chronos-base_load_2025_raw.csv
+load,3m,3,3,2025,364,bolt-base,False,638.9193156501083,379.48379429467514,259.43552135543314,-0.3562547928425577,10.974695107199608,0.0,IJEPES\orginal\code\data\results_extended\bolt-base_load_2025_raw.csv
+load,3m,3,3,2025,364,bolt-small,False,638.9193156501083,387.30665759423067,251.6126580558776,-0.3455124992288754,10.055760205378201,0.0,IJEPES\orginal\code\data\results_extended\bolt-small_load_2025_raw.csv
+load,3m,3,3,2025,364,timesfm25,False,638.9193156501083,402.4651876508482,236.4541279992601,-0.32469692641562353,10.595093465697248,0.0,IJEPES\orginal\code\data\results_extended\timesfm25_load_2025_raw_ctx168.csv
+load,3m,3,3,2025,364,chronos-small,False,638.9193156501083,421.49824574107055,217.42106990903773,-0.2985608825475099,8.546140770214496,2.220446049250313e-16,IJEPES\orginal\code\data\results_extended\chronos-small_load_2025_raw.csv

@@ -1,0 +1,16 @@
+{
+  "repo": "Salesforce/moirai-1.1-R-base",
+  "revision": "a0358780de4cdd7ac7963b12ae9985d225d55026",
+  "files": [
+    {
+      "file": "config.json",
+      "bytes": 683,
+      "sha256": "4108d6cf5cb2ab27365fab7a1f348f5e908d78e59e8341d79d62070ab9328efc"
+    },
+    {
+      "file": "model.safetensors",
+      "bytes": 365449072,
+      "sha256": "a533dc23e2981c558ec030d49260053b9e93d87d3deb8bf22cb158118ba29b0e"
+    }
+  ]
+}

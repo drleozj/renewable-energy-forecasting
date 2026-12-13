@@ -1,0 +1,19 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/moirai-base/seed_2/gefcom__solar__zone1/artifact.npz",
+  "artifact_sha256": "9036b90b8bab0b751c2a855567f9f9cd69eb0f329165670270dacc22b6d6b170",
+  "completed_at": "2026-12-06T07:24:37.021311+00:00",
+  "domain": "gefcom",
+  "inference_seconds": 14.745937880012207,
+  "input_sha256": "2a64f9804de0d30803e114095c7c21da41e92557fc3fce929a76fecb0733be10",
+  "job_id": "gefcom__solar__zone1",
+  "metrics_sha256": "2da437a9daa7713c4c53db5e7d0554ae1d62ddda587dfbf295769c6a7a11c299",
+  "model": "moirai-base",
+  "n_windows": 30,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/moirai-base/seed_2/protocol.json",
+  "protocol_sha256": "a43bfa990e9a69dd467e8d28f5d45e5ddbfd7a5c2ed13948bc68cebe9670f868",
+  "seed": 2,
+  "series": "solar",
+  "status": "completed",
+  "year": 0,
+  "zone": 1
+}

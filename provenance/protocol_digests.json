@@ -1,0 +1,50 @@
+{
+  "revision/results/p2/full/gpu/predictions/chronos2/seed_42/protocol.json": {
+    "original": "cc40ff632df7fdc6f1eb71630c3478db279056fd4a5018eb79cb9e9553197cf5",
+    "published": "72c6a219cee9e3961525c701c24978969c604f4b7748046732f522229c722d3c"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-base/seed_1/protocol.json": {
+    "original": "6696f5b281011bf4baee51d795f31a156236f7a1eb393561194310041216df0a",
+    "published": "bf05428572a55efc58e4464123bb59b3840bccb7784fa9213ad4b0f11f9596fc"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-base/seed_2/protocol.json": {
+    "original": "5d8d212553abae91ab2430164239f9b6a8ad485358cc4710eba877240927f124",
+    "published": "a43bfa990e9a69dd467e8d28f5d45e5ddbfd7a5c2ed13948bc68cebe9670f868"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-base/seed_3/protocol.json": {
+    "original": "da70e2f0f7312a7eec93267b643cd7dd9882a816a72c71481c487d808858bb87",
+    "published": "254a13d84b724f9f4854276238f16ed3c8cde5ac9ad367e00ee6b500b173a7e2"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-base/seed_4/protocol.json": {
+    "original": "4ebcc36d35d831981bd50457ce8b057875341a120d5b1ea7f0355181e9aee308",
+    "published": "d5b3c4abdcbcbdd2f4b537ef27aedebf3149e37312e87726fc18a0671ef0221b"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-base/seed_42/protocol.json": {
+    "original": "329ba7be1db8ade4316436db875103728ddecc8f44a10663fbfbacfc9a20438d",
+    "published": "d2460a2ed8ad540e179cb47018cfe44f96eecac25ea734cb161f49381f0a5c16"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-small/seed_1/protocol.json": {
+    "original": "617ccad839313dbc1a23ce7165d0aadde3ca4c77ae85992f6af83c9df1e7270b",
+    "published": "65000dc49225d0c7c4246de17ce1f8785239ce2b091e9f872103243a180429cd"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-small/seed_2/protocol.json": {
+    "original": "f0c28eb166ffa526de1d2c1ab1d97db9c4abef04fd8c46d603e262d0c0e97038",
+    "published": "ee0afcf86d3f7ac53c3db6d9a8de91aa1ae13d53c4635cb5fcd60dc3b401af9a"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-small/seed_3/protocol.json": {
+    "original": "3f7f7550714e088fb16432bd9ca8b75239bd6bf6a60432e01a27f164176e55ed",
+    "published": "58738008a8a044668ce3ce9cd87e4e78338b9127f1e0a0d459320737fd601666"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-small/seed_4/protocol.json": {
+    "original": "cef56bde36d63b2060a6aa14fb547740abb36200fed83c3c5363eb2d15c39bf5",
+    "published": "85930b9a724b9752c7269d5dd32127c3de50fa0fb8c72fb47f8b3d4ab096a5af"
+  },
+  "revision/results/p2/full/gpu/predictions/moirai-small/seed_42/protocol.json": {
+    "original": "d8949d5053fa642573f3b31d0ce6d016c99ee4bc45ae7040c734164f74d84998",
+    "published": "409a3fde80209140136463f945539e6aeb208214a8b45ea0c89bfbc9323c24f6"
+  },
+  "revision/results/p2/full/gpu/predictions/tirex/seed_42/protocol.json": {
+    "original": "18590b99830e30b49c54b476fcf4dea1c359e9d46f07448e2522fefd66d8b32a",
+    "published": "17823369cb8e2a58a0ba4537d8b18ddcee933e709b84e498e153ea2434107ec1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/tirex/seed_42/point__wind__2024/artifact.npz",
+  "artifact_sha256": "01cf34a17514d4951de05ebf62dc1723af2464521e09bd2392cf6b5d04334020",
+  "completed_at": "2026-12-06T05:04:48.146255+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/tirex/seed_42/tirex_wind_2024_raw.csv",
+  "csv_sha256": "dc0b7eb7eb4f9d4d8650ac9569aa0d7634aaa71307f94fc63e88815f2d1935e4",
+  "domain": "point",
+  "inference_seconds": 171.28089852409903,
+  "input_sha256": "3be10cd4ef7b026a62e56d67346a058a5492aa244f199ae45defa715a21e35af",
+  "job_id": "point__wind__2024",
+  "metrics_sha256": "6ae4a8e25e18341d9d74afc6000483b440858d0676ab15fa2a80f50da49baf2c",
+  "model": "tirex",
+  "n_windows": 366,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/tirex/seed_42/protocol.json",
+  "protocol_sha256": "17823369cb8e2a58a0ba4537d8b18ddcee933e709b84e498e153ea2434107ec1",
+  "seed": 42,
+  "series": "wind",
+  "status": "completed",
+  "year": 2024,
+  "zone": 0
+}

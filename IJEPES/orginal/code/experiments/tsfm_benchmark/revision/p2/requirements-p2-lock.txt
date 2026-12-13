@@ -1,0 +1,41 @@
+# T13 P2 environment lock manifest (three separate environments).
+# This file is intentionally comments-only. Do not combine incompatible environments.
+# Full exact pip locks are in locks/<environment>.txt; raw freeze and pip-check logs are in revision/results/p2.
+# energy-data was read only; before/after pip freeze equality verified.
+
+# [energy-data] Python 3.10.20
+# Full lock: IJEPES\orginal\code\experiments\tsfm_benchmark\revision\p2\locks\energy-data.txt
+# SHA-256: a025f596174e4c11357710381edb169be553efb0a4b5e39e7fc22881d750c218
+# torch==2.13.0+cpu
+# chronos-forecasting==2.3.1
+# numpy==2.2.6
+# pandas==2.3.3
+# scipy==1.15.3
+# jax==0.6.2
+# pyarrow==25.0.0
+# huggingface-hub==1.25.1
+# transformers==5.14.1
+
+# [paper1-moirai] Python 3.10.22
+# Full lock: IJEPES\orginal\code\experiments\tsfm_benchmark\revision\p2\locks\paper1-moirai.txt
+# SHA-256: c0d58758c9c7829be251890eaac1809946ce9c6074a0b25ea085b28945391fe2
+# torch==2.4.1+cpu
+# uni2ts==2.0.0
+# numpy==1.26.4
+# pandas==2.1.4
+# scipy==1.11.4
+# gluonts==0.14.4
+# lightning==2.6.6
+# jax==0.4.38
+# pyarrow==20.0.0
+# huggingface-hub==0.36.0
+
+# [paper1-tirex] Python 3.10.22
+# Full lock: IJEPES\orginal\code\experiments\tsfm_benchmark\revision\p2\locks\paper1-tirex.txt
+# SHA-256: f92f1872526990f98ac09fbd1c4c68a9d9c0cd8dec6b6be5fbba1f0223b94a93
+# torch==2.4.1+cpu
+# tirex-ts==1.4.2
+# numpy==1.26.4
+# pandas==2.3.3
+# scipy==1.15.3
+# huggingface-hub==0.36.0

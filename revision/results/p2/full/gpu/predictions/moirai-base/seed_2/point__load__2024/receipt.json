@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/moirai-base/seed_2/point__load__2024/artifact.npz",
+  "artifact_sha256": "a7292cb740090125bee26170b98bd798ab4c835a04e4f1fc4fa25706c827800f",
+  "completed_at": "2026-12-06T07:09:17.283016+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/moirai-base/seed_2/moirai-base_load_2024_raw.csv",
+  "csv_sha256": "f9e37d065a8958286427670cdf8eea66e40dbe8eb295cb7f4d5274d3d9c02fe8",
+  "domain": "point",
+  "inference_seconds": 180.60458599135745,
+  "input_sha256": "b0871b91ed497f935f0adf95fbed5647b02e9a9b4a7b86a929ea908db82d49e5",
+  "job_id": "point__load__2024",
+  "metrics_sha256": "b243ad545172ff633008139323409173a28a68b68dc632d9cc34d9058aabff60",
+  "model": "moirai-base",
+  "n_windows": 366,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/moirai-base/seed_2/protocol.json",
+  "protocol_sha256": "a43bfa990e9a69dd467e8d28f5d45e5ddbfd7a5c2ed13948bc68cebe9670f868",
+  "seed": 2,
+  "series": "load",
+  "status": "completed",
+  "year": 2024,
+  "zone": 0
+}

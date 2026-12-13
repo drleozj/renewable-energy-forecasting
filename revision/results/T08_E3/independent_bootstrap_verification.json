@@ -1,0 +1,1812 @@
+{
+  "status": "passed",
+  "method": "independent_multinomial_count_weighted_sums_of_squared_errors",
+  "bootstrap_replicates": 2000,
+  "seed_reset_per_cutoff": 42,
+  "DID_intervals_verified": 60,
+  "total_intervals_verified": 180,
+  "maximum_endpoint_abs_difference": 5.551115123125783e-16,
+  "date_pairs_verified": 1573,
+  "records": [
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.235925015254795,
+      "ci_hi": 0.08462759927978801,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.2994154280929419,
+      "ci_hi": 0.015143471933599929,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.2147972543269015,
+      "ci_hi": 0.0917063805504599,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.2629736505933268,
+      "ci_hi": 0.08498558641231484,
+      "maximum_endpoint_abs_difference": 5.551115123125783e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.2994154280929419,
+      "ci_hi": 0.015143471933599929,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.17664956917740635,
+      "ci_hi": 0.07344653915583728,
+      "maximum_endpoint_abs_difference": 9.71445146547012e-17
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.22027977253507025,
+      "ci_hi": 0.013697585019926921,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.2994154280929419,
+      "ci_hi": 0.015143471933599929,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.1630703356861939,
+      "ci_hi": 0.08716510568676837,
+      "maximum_endpoint_abs_difference": 3.3306690738754696e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.23813744187692062,
+      "ci_hi": 0.00037528244910504244,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.2994154280929419,
+      "ci_hi": 0.015143471933599929,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "solar",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.1518544789403246,
+      "ci_hi": 0.10876057216328046,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.08337222590643906,
+      "ci_hi": 0.11990992999962624,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.10695029602670945,
+      "ci_hi": 0.10049645670658938,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.14900308502944046,
+      "ci_hi": 0.09235152334873341,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.09067708533355988,
+      "ci_hi": 0.126928126794391,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.10695029602670945,
+      "ci_hi": 0.10049645670658938,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.1506243822290302,
+      "ci_hi": 0.10618993522852985,
+      "maximum_endpoint_abs_difference": 1.3877787807814457e-17
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.05364032531561891,
+      "ci_hi": 0.11833222360289468,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.10695029602670945,
+      "ci_hi": 0.10049645670658938,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.14548148478423453,
+      "ci_hi": 0.070028789533296,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.08863121871830162,
+      "ci_hi": 0.10283603568277938,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.10695029602670945,
+      "ci_hi": 0.10049645670658938,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.1218836446866572,
+      "ci_hi": 0.09449955988485595,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.05400657647104685,
+      "ci_hi": 0.10299842014648745,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.12744639211965633,
+      "ci_hi": 0.06002022330614409,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.17026153828419474,
+      "ci_hi": 0.04870839941261668,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.042173652542063844,
+      "ci_hi": 0.09695243250623352,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.12744639211965633,
+      "ci_hi": 0.06002022330614409,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.1716381304990867,
+      "ci_hi": 0.040700643393904286,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.04929704963296865,
+      "ci_hi": 0.10055473336022747,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.12744639211965633,
+      "ci_hi": 0.06002022330614409,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.17344034255640148,
+      "ci_hi": 0.05568494502757005,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.05236548262216002,
+      "ci_hi": 0.0870958396307334,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.12744639211965633,
+      "ci_hi": 0.06002022330614409,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "wind_total",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.15620814967729416,
+      "ci_hi": 0.054905625507939496,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.0917006539760185,
+      "ci_hi": 0.0858203980779709,
+      "maximum_endpoint_abs_difference": 9.71445146547012e-17
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.11681732231790976,
+      "ci_hi": 0.1700291467548503,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.08296719908181555,
+      "ci_hi": 0.14304181015018175,
+      "maximum_endpoint_abs_difference": 1.3877787807814457e-17
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.08916163359126719,
+      "ci_hi": 0.09717053912360564,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.11681732231790976,
+      "ci_hi": 0.1700291467548503,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.09456279027058886,
+      "ci_hi": 0.1467299876559911,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.06488595433238879,
+      "ci_hi": 0.06525566352180609,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.11681732231790976,
+      "ci_hi": 0.1700291467548503,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.10177150960609933,
+      "ci_hi": 0.15251408757717105,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 106,
+      "ci_lo": -0.07488792546614426,
+      "ci_hi": 0.05541847609377338,
+      "maximum_endpoint_abs_difference": 6.938893903907228e-18
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.11681732231790976,
+      "ci_hi": 0.1700291467548503,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "load",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 106,
+      "ci_lo": -0.07521104216630035,
+      "ci_hi": 0.15087163239663767,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 107,
+      "ci_lo": -0.09592791417636505,
+      "ci_hi": 0.05007877047085209,
+      "maximum_endpoint_abs_difference": 3.191891195797325e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 107,
+      "ci_lo": -0.04896210884764168,
+      "ci_hi": 0.08276546111211304,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 107,
+      "ci_lo": -0.060333322341264595,
+      "ci_hi": 0.1339100090912471,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 107,
+      "ci_lo": -0.15968344232773496,
+      "ci_hi": 0.002020826417163998,
+      "maximum_endpoint_abs_difference": 3.0531133177191805e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 107,
+      "ci_lo": -0.04896210884764168,
+      "ci_hi": 0.08276546111211304,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 107,
+      "ci_lo": -0.00894944239278675,
+      "ci_hi": 0.1936408654032104,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 107,
+      "ci_lo": -0.049558690956481244,
+      "ci_hi": 0.024673257090857863,
+      "maximum_endpoint_abs_difference": 6.938893903907228e-18
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 107,
+      "ci_lo": -0.04896210884764168,
+      "ci_hi": 0.08276546111211304,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 107,
+      "ci_lo": -0.045625537366366306,
+      "ci_hi": 0.10253750064562975,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 107,
+      "ci_lo": -0.04112328747877263,
+      "ci_hi": 0.05174172183087145,
+      "maximum_endpoint_abs_difference": 3.2612801348363973e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 107,
+      "ci_lo": -0.04896210884764168,
+      "ci_hi": 0.08276546111211304,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "official_release",
+      "series": "aemo_wind",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 107,
+      "ci_lo": -0.06840667278737916,
+      "ci_hi": 0.0937597506807043,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.26166647456989245,
+      "ci_hi": 0.04184546322568358,
+      "maximum_endpoint_abs_difference": 3.2612801348363973e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.31434093785636097,
+      "ci_hi": -0.008868539911526903,
+      "maximum_endpoint_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.19679186530243667,
+      "ci_hi": 0.08935291894136106,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.27644498822729685,
+      "ci_hi": 0.04215578028459193,
+      "maximum_endpoint_abs_difference": 5.551115123125783e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.31434093785636097,
+      "ci_hi": -0.008868539911526903,
+      "maximum_endpoint_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.16087096076116916,
+      "ci_hi": 0.06821696160153068,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.19429916523269955,
+      "ci_hi": 0.0066476082851152024,
+      "maximum_endpoint_abs_difference": 5.551115123125783e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.31434093785636097,
+      "ci_hi": -0.008868539911526903,
+      "maximum_endpoint_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.20016851494707133,
+      "ci_hi": 0.06681870830741948,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.21422755799333146,
+      "ci_hi": -0.0015219636561250643,
+      "maximum_endpoint_abs_difference": 3.191891195797325e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.31434093785636097,
+      "ci_hi": -0.008868539911526903,
+      "maximum_endpoint_abs_difference": 4.440892098500626e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "solar",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.18829828306821256,
+      "ci_hi": 0.07601460960164075,
+      "maximum_endpoint_abs_difference": 3.3306690738754696e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.0819023922955475,
+      "ci_hi": 0.10073375443070333,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.13857429634170448,
+      "ci_hi": 0.060730109318614396,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.15865982799829653,
+      "ci_hi": 0.06130362474997458,
+      "maximum_endpoint_abs_difference": 3.2612801348363973e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.07993876034747012,
+      "ci_hi": 0.1151113496398409,
+      "maximum_endpoint_abs_difference": 3.191891195797325e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.13857429634170448,
+      "ci_hi": 0.060730109318614396,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.17521636391397605,
+      "ci_hi": 0.05975326568905213,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.05504349766512173,
+      "ci_hi": 0.09609027470559518,
+      "maximum_endpoint_abs_difference": 3.191891195797325e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.13857429634170448,
+      "ci_hi": 0.060730109318614396,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.15644865794745952,
+      "ci_hi": 0.036535739863049074,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.09362908707106543,
+      "ci_hi": 0.08860617927769535,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.13857429634170448,
+      "ci_hi": 0.060730109318614396,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.13725062983870753,
+      "ci_hi": 0.06237293588118473,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.06211337311752542,
+      "ci_hi": 0.08492891999440833,
+      "maximum_endpoint_abs_difference": 3.191891195797325e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.14975222336057326,
+      "ci_hi": 0.032578716758037224,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.1712564481841854,
+      "ci_hi": 0.03221293862741851,
+      "maximum_endpoint_abs_difference": 9.71445146547012e-17
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.040169738529015384,
+      "ci_hi": 0.08410823999564271,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.14975222336057326,
+      "ci_hi": 0.032578716758037224,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.1777001352811172,
+      "ci_hi": 0.024624316462679794,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.052040703662602286,
+      "ci_hi": 0.08431266963742311,
+      "maximum_endpoint_abs_difference": 2.1510571102112408e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.14975222336057326,
+      "ci_hi": 0.032578716758037224,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.18072493052354127,
+      "ci_hi": 0.035118399359530594,
+      "maximum_endpoint_abs_difference": 3.2612801348363973e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.061888439922141165,
+      "ci_hi": 0.07070751298963862,
+      "maximum_endpoint_abs_difference": 4.371503159461554e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.14975222336057326,
+      "ci_hi": 0.032578716758037224,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "wind_total",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.15582896452279224,
+      "ci_hi": 0.03957446986630404,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.08980025807899812,
+      "ci_hi": 0.08576635754763787,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.11078940952647912,
+      "ci_hi": 0.15112233337084927,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.0783785674256763,
+      "ci_hi": 0.1294368010234453,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.08991221048931301,
+      "ci_hi": 0.08157682915763274,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.11078940952647912,
+      "ci_hi": 0.15112233337084927,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.08216846259159451,
+      "ci_hi": 0.13634650519030497,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.06784315240497578,
+      "ci_hi": 0.05114441743962246,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.11078940952647912,
+      "ci_hi": 0.15112233337084927,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.09026403083500016,
+      "ci_hi": 0.14006133707941135,
+      "maximum_endpoint_abs_difference": 3.191891195797325e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 119,
+      "ci_lo": -0.07895466517049733,
+      "ci_hi": 0.04313603461221796,
+      "maximum_endpoint_abs_difference": 3.2612801348363973e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.11078940952647912,
+      "ci_hi": 0.15112233337084927,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "load",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 119,
+      "ci_lo": -0.07024683693710564,
+      "ci_hi": 0.13727485219432548,
+      "maximum_endpoint_abs_difference": 9.71445146547012e-17
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 120,
+      "ci_lo": -0.10409401685258309,
+      "ci_hi": 0.037559412826979145,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 120,
+      "ci_lo": -0.040471035815231385,
+      "ci_hi": 0.0854755332012329,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 120,
+      "ci_lo": -0.038407312987587997,
+      "ci_hi": 0.14808853640674766,
+      "maximum_endpoint_abs_difference": 3.3306690738754696e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 120,
+      "ci_lo": -0.18093449763918912,
+      "ci_hi": -0.027312200668542806,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 120,
+      "ci_lo": -0.040471035815231385,
+      "ci_hi": 0.0854755332012329,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 120,
+      "ci_lo": 0.024215071513054146,
+      "ci_hi": 0.2194644590238235,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 120,
+      "ci_lo": -0.048852767271867874,
+      "ci_hi": 0.01948590113289032,
+      "maximum_endpoint_abs_difference": 2.185751579730777e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 120,
+      "ci_lo": -0.040471035815231385,
+      "ci_hi": 0.0854755332012329,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 120,
+      "ci_lo": -0.03324073728324547,
+      "ci_hi": 0.1069766897895424,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 120,
+      "ci_lo": -0.039558632995351194,
+      "ci_hi": 0.04960465520125983,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 120,
+      "ci_lo": -0.040471035815231385,
+      "ci_hi": 0.0854755332012329,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "hf_first_weights",
+      "series": "aemo_wind",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 120,
+      "ci_lo": -0.058873195204096014,
+      "ci_hi": 0.08958645450409365,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.25580279981642784,
+      "ci_hi": 0.1490126520428729,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.3293718225518056,
+      "ci_hi": 0.03096219794189545,
+      "maximum_endpoint_abs_difference": 3.3306690738754696e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.2544047884499126,
+      "ci_hi": 0.055844135232355985,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.2239548855204984,
+      "ci_hi": 0.19733301339103615,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.3293718225518056,
+      "ci_hi": 0.03096219794189545,
+      "maximum_endpoint_abs_difference": 3.3306690738754696e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.27801299988994466,
+      "ci_hi": 0.005637244059090893,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.2393091504846675,
+      "ci_hi": 0.04820662128660258,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.3293718225518056,
+      "ci_hi": 0.03096219794189545,
+      "maximum_endpoint_abs_difference": 3.3306690738754696e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.1888922289985564,
+      "ci_hi": 0.07743508659586536,
+      "maximum_endpoint_abs_difference": 3.191891195797325e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.24034204497214023,
+      "ci_hi": 0.054787884281473645,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.3293718225518056,
+      "ci_hi": 0.03096219794189545,
+      "maximum_endpoint_abs_difference": 3.3306690738754696e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "solar",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.18683144840744656,
+      "ci_hi": 0.0960200258300556,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.09240589991405826,
+      "ci_hi": 0.1334593355874586,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.10934232838908527,
+      "ci_hi": 0.11393604382694042,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.14983392660100855,
+      "ci_hi": 0.10073646262885418,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.094859876464885,
+      "ci_hi": 0.13232966325018772,
+      "maximum_endpoint_abs_difference": 3.3306690738754696e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.10934232838908527,
+      "ci_hi": 0.11393604382694042,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.1519680346143136,
+      "ci_hi": 0.11686040891318929,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.04273446726188457,
+      "ci_hi": 0.13287408293080644,
+      "maximum_endpoint_abs_difference": 1.942890293094024e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.10934232838908527,
+      "ci_hi": 0.11393604382694042,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.1633589966078925,
+      "ci_hi": 0.07451083367760078,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.09867274747661688,
+      "ci_hi": 0.1157292626648571,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.10934232838908527,
+      "ci_hi": 0.11393604382694042,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.12429322882490058,
+      "ci_hi": 0.10725155938524134,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.0336795247165175,
+      "ci_hi": 0.13901320556381483,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.14076029329841322,
+      "ci_hi": 0.061359524270958574,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.20848503616754754,
+      "ci_hi": 0.024836186234980257,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.03294838765020127,
+      "ci_hi": 0.11861915789975229,
+      "maximum_endpoint_abs_difference": 1.0408340855860843e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.14076029329841322,
+      "ci_hi": 0.061359524270958574,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.19897721288840753,
+      "ci_hi": 0.02893193252666056,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.039480315008996396,
+      "ci_hi": 0.12375377230938761,
+      "maximum_endpoint_abs_difference": 1.0408340855860843e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.14076029329841322,
+      "ci_hi": 0.061359524270958574,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.20073393020293695,
+      "ci_hi": 0.046418792966731556,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.03571737215001598,
+      "ci_hi": 0.11690999268445736,
+      "maximum_endpoint_abs_difference": 1.0408340855860843e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.14076029329841322,
+      "ci_hi": 0.061359524270958574,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "wind_total",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.1930196707958506,
+      "ci_hi": 0.03561882274118433,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.10713759221334507,
+      "ci_hi": 0.09310815437429905,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.1439522013697523,
+      "ci_hi": 0.18044491298455653,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.10757101392723019,
+      "ci_hi": 0.14655057178403122,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.09802302804569933,
+      "ci_hi": 0.11273330210996195,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.1439522013697523,
+      "ci_hi": 0.18044491298455653,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.12300132080589105,
+      "ci_hi": 0.1460628042918532,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.06963871233495346,
+      "ci_hi": 0.07976633172963075,
+      "maximum_endpoint_abs_difference": 1.3877787807814457e-17
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.1439522013697523,
+      "ci_hi": 0.18044491298455653,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.13509770495703732,
+      "ci_hi": 0.14898291065341437,
+      "maximum_endpoint_abs_difference": 0.0
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 89,
+      "ci_lo": -0.0820245006836813,
+      "ci_hi": 0.06994783546568362,
+      "maximum_endpoint_abs_difference": 1.249000902703301e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.1439522013697523,
+      "ci_hi": 0.18044491298455653,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "load",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 89,
+      "ci_lo": -0.1041581215754001,
+      "ci_hi": 0.14425286735571502,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "chronos-small",
+      "contrast": "DID",
+      "n_days": 90,
+      "ci_lo": -0.1162668247572335,
+      "ci_hi": 0.06259829839709197,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "chronos-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 90,
+      "ci_lo": -0.031905111837218975,
+      "ci_hi": 0.10506343226609932,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "chronos-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 90,
+      "ci_lo": -0.046493433007440806,
+      "ci_hi": 0.1706314556240437,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "chronos-base",
+      "contrast": "DID",
+      "n_days": 90,
+      "ci_lo": -0.17756983069560617,
+      "ci_hi": 0.00934624673041819,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "chronos-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 90,
+      "ci_lo": -0.031905111837218975,
+      "ci_hi": 0.10506343226609932,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "chronos-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 90,
+      "ci_lo": 0.006611235920617914,
+      "ci_hi": 0.23608520887590256,
+      "maximum_endpoint_abs_difference": 1.1102230246251565e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "bolt-small",
+      "contrast": "DID",
+      "n_days": 90,
+      "ci_lo": -0.04724265793390647,
+      "ci_hi": 0.03639820251192153,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "bolt-small",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 90,
+      "ci_lo": -0.031905111837218975,
+      "ci_hi": 0.10506343226609932,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "bolt-small",
+      "contrast": "comparator_year_difference",
+      "n_days": 90,
+      "ci_lo": -0.03861459681899793,
+      "ci_hi": 0.12107728088350606,
+      "maximum_endpoint_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "bolt-base",
+      "contrast": "DID",
+      "n_days": 90,
+      "ci_lo": -0.03614514010056433,
+      "ci_hi": 0.06420877411275697,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "bolt-base",
+      "contrast": "TimesFM_year_difference",
+      "n_days": 90,
+      "ci_lo": -0.031905111837218975,
+      "ci_hi": 0.10506343226609932,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    },
+    {
+      "cutoff_label": "qkv_fusion_update_sensitivity",
+      "series": "aemo_wind",
+      "comparator": "bolt-base",
+      "contrast": "comparator_year_difference",
+      "n_days": 90,
+      "ci_lo": -0.06643473554006515,
+      "ci_hi": 0.10796417187922976,
+      "maximum_endpoint_abs_difference": 2.0816681711721685e-16
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/tirex/seed_42/gefcom__solar__zone3/artifact.npz",
+  "artifact_sha256": "c0c4e7cc019f9d596375c52e4334970562c5bd9f09cd4756684c1b2137bc2ab4",
+  "completed_at": "2026-12-06T05:31:55.745049+00:00",
+  "domain": "gefcom",
+  "inference_seconds": 14.64236859389348,
+  "input_sha256": "da56c94c09561f83aab7977f3a14413b6411fb3d61e53ee74725d93f7b39b05c",
+  "job_id": "gefcom__solar__zone3",
+  "metrics_sha256": "4127a9fe8172d65f417a0e0277cb143a5fe1442f5fa62f0a639c27c62a3c2556",
+  "model": "tirex",
+  "n_windows": 30,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/tirex/seed_42/protocol.json",
+  "protocol_sha256": "17823369cb8e2a58a0ba4537d8b18ddcee933e709b84e498e153ea2434107ec1",
+  "seed": 42,
+  "series": "solar",
+  "status": "completed",
+  "year": 0,
+  "zone": 3
+}

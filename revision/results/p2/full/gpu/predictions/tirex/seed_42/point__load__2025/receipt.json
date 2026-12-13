@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/tirex/seed_42/point__load__2025/artifact.npz",
+  "artifact_sha256": "9eddc950856be41931c866e798c66e8d455292779b42e731dc59c37ad9f802a8",
+  "completed_at": "2026-12-06T05:19:41.399761+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/tirex/seed_42/tirex_load_2025_raw.csv",
+  "csv_sha256": "beddc4b2b4184de0dea6df8a3a64dfc8f4ed8e1d16a1fc2c932a9259122ae1b5",
+  "domain": "point",
+  "inference_seconds": 171.6372311086743,
+  "input_sha256": "d0b79330010f7339d5497931d7d3cdb2e36f25ba141390d5ec27cbed9c8441fa",
+  "job_id": "point__load__2025",
+  "metrics_sha256": "6794b8578353f53fc83a699f032aee0ef061aef0e1e2d9b4989c526b01bbef75",
+  "model": "tirex",
+  "n_windows": 364,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/tirex/seed_42/protocol.json",
+  "protocol_sha256": "17823369cb8e2a58a0ba4537d8b18ddcee933e709b84e498e153ea2434107ec1",
+  "seed": 42,
+  "series": "load",
+  "status": "completed",
+  "year": 2025,
+  "zone": 0
+}

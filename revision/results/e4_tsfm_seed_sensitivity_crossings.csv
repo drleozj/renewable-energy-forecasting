@@ -1,0 +1,9 @@
+series,year,best_tsfm,archived_best_tsfm,crossing_train_len,primary_crossing_train_len,crossing_changed,three_year_all_seeds_better,three_year_all_seeds_dm_significant
+load,2024,bolt-base,bolt-base,not_observed,not_observed,False,False,False
+load,2025,chronos-base,chronos-base,not_observed,not_observed,False,False,False
+solar,2024,bolt-small,bolt-small,not_observed,not_observed,False,False,False
+solar,2025,bolt-base,bolt-base,not_observed,not_observed,False,False,False
+wind,2024,timesfm25,timesfm25,3m,3m,False,True,True
+wind,2025,bolt-small,bolt-small,3m,3m,False,True,True
+wind_total,2024,timesfm25,timesfm25,3m,3m,False,True,True
+wind_total,2025,timesfm25,timesfm25,6m,6m,False,True,False

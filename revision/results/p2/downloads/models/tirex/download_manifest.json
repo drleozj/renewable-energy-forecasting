@@ -1,0 +1,11 @@
+{
+  "repo": "NX-AI/TiRex",
+  "revision": "43ebaaff068c1390785c387b3e5178df3f4c92ca",
+  "files": [
+    {
+      "file": "model.ckpt",
+      "bytes": 141230262,
+      "sha256": "b8c3f5a036c63272ce4b91c00187e26922a394cb6cb49d4e16db070ad0422314"
+    }
+  ]
+}

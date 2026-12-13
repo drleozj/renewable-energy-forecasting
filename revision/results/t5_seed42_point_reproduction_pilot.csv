@@ -1,0 +1,3 @@
+model,series,year,n_windows,array_equal,max_abs_diff,rmse_between_predictions,array_equal_float32
+chronos-small,wind,2024,3,False,4.8828125045474735e-05,2.966344207150784e-05,True
+chronos-base,wind,2024,3,False,5.859375005456968e-05,3.028481114013515e-05,True

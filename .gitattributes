@@ -1,0 +1,2 @@
+# Keep SHA-256 protected data and pipeline inputs identical on every platform.
+* -text

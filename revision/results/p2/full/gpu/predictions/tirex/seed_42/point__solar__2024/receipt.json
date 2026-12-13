@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/tirex/seed_42/point__solar__2024/artifact.npz",
+  "artifact_sha256": "059182730a7f45e1d982ed2a8ca0470dc692c0f24463769de4ddbe86ec515db3",
+  "completed_at": "2026-12-06T04:58:54.047540+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/tirex/seed_42/tirex_solar_2024_raw.csv",
+  "csv_sha256": "676f775f26fdba76c845f727d3591a05174942fd028a728d3b1c8baa112b5a47",
+  "domain": "point",
+  "inference_seconds": 175.4845568589517,
+  "input_sha256": "a8bf6f1761849c8fd5ea5f6e0294164796dde498821f523cfbe2881c4769a366",
+  "job_id": "point__solar__2024",
+  "metrics_sha256": "ad614e10f34db117b84c9cac5cadf3cdd29334c83025ee46c6795a34780fdf43",
+  "model": "tirex",
+  "n_windows": 366,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/tirex/seed_42/protocol.json",
+  "protocol_sha256": "17823369cb8e2a58a0ba4537d8b18ddcee933e709b84e498e153ea2434107ec1",
+  "seed": 42,
+  "series": "solar",
+  "status": "completed",
+  "year": 2024,
+  "zone": 0
+}

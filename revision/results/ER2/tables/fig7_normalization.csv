@@ -1,0 +1,17 @@
+model,series,year,seed,raw,instnorm,file
+chronos-small,load,2024,42,0.4483680144889919,-0.13018149560704617,IJEPES/orginal/code/data/results_extended/chronos-small_load_2024_instnorm.csv
+chronos-base,load,2024,42,0.5106771172424671,0.0767322705714274,IJEPES/orginal/code/data/results_extended/chronos-base_load_2024_instnorm.csv
+chronos-small,load,2025,42,0.42120196403536214,-0.04963217802173747,IJEPES/orginal/code/data/results_extended/chronos-small_load_2025_instnorm.csv
+chronos-base,load,2025,42,0.48282642406711784,0.16239879759627274,IJEPES/orginal/code/data/results_extended/chronos-base_load_2025_instnorm.csv
+chronos-small,solar,2024,42,0.061491855836214415,0.051239121230524765,IJEPES/orginal/code/data/results_extended/chronos-small_solar_2024_instnorm.csv
+chronos-base,solar,2024,42,0.06355252123070176,0.05254105255948638,IJEPES/orginal/code/data/results_extended/chronos-base_solar_2024_instnorm.csv
+chronos-small,solar,2025,42,0.06737762446860185,0.026663506302795348,IJEPES/orginal/code/data/results_extended/chronos-small_solar_2025_instnorm.csv
+chronos-base,solar,2025,42,0.08319826752355564,0.07005570551900464,IJEPES/orginal/code/data/results_extended/chronos-base_solar_2025_instnorm.csv
+chronos-small,wind,2024,42,0.22815220560362204,0.25614367125466586,IJEPES/orginal/code/data/results_extended/chronos-small_wind_2024_instnorm.csv
+chronos-base,wind,2024,42,0.23539931559618765,0.2418774525417815,IJEPES/orginal/code/data/results_extended/chronos-base_wind_2024_instnorm.csv
+chronos-small,wind,2025,42,0.24556333541723618,0.26684786263442195,IJEPES/orginal/code/data/results_extended/chronos-small_wind_2025_instnorm.csv
+chronos-base,wind,2025,42,0.25763879651149635,0.26439940943265183,IJEPES/orginal/code/data/results_extended/chronos-base_wind_2025_instnorm.csv
+chronos-small,wind_total,2024,42,0.2738459433851428,0.3069199535163817,IJEPES/orginal/code/data/results_extended/chronos-small_wind_total_2024_instnorm.csv
+chronos-base,wind_total,2024,42,0.2814140808372264,0.31232788070285045,IJEPES/orginal/code/data/results_extended/chronos-base_wind_total_2024_instnorm.csv
+chronos-small,wind_total,2025,42,0.28782368748121545,0.3180440732055285,IJEPES/orginal/code/data/results_extended/chronos-small_wind_total_2025_instnorm.csv
+chronos-base,wind_total,2025,42,0.3052698318348852,0.31757339177915134,IJEPES/orginal/code/data/results_extended/chronos-base_wind_total_2025_instnorm.csv

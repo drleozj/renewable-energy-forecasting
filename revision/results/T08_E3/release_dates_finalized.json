@@ -1,0 +1,29 @@
+{
+  "status": "finalized_from_T02_and_G1_D8_D9",
+  "Chronos-T5": {
+    "first_hf_commit": "2024-02-21"
+  },
+  "Chronos-Bolt": {
+    "first_hf_weights": "2024-11-13"
+  },
+  "TimesFM-2.5": {
+    "official_release": "2025-09-15",
+    "first_hf_weights": "2025-09-02",
+    "qkv_fusion_update": "2025-10-02",
+    "update_interpretation": "Structural QKV repackaging; T02 reports no retraining"
+  },
+  "authority": [
+    "revision/reports/G1_decisions.md:D8/D9",
+    "revision/reports/T02/pretraining_corpora.md:Section 1"
+  ],
+  "primary_links_recorded_by_T02": [
+    "https://huggingface.co/amazon/chronos-t5-small/commits/main",
+    "https://huggingface.co/amazon/chronos-t5-base/commits/main",
+    "https://huggingface.co/amazon/chronos-bolt-small/commits/main",
+    "https://huggingface.co/amazon/chronos-bolt-base/commits/main",
+    "https://huggingface.co/google/timesfm-2.5-200m-pytorch/commits/main",
+    "https://github.com/google-research/timesfm"
+  ],
+  "source_boundary": "Dates adopted from the completed T02 source audit and G1; no new network retrieval",
+  "training_cutoff_boundary": "Public release dates are not a fully disclosed global pretraining cutoff"
+}

@@ -1,0 +1,77 @@
+{
+ "wind_zone1": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "wind_zone2": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "wind_zone3": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "wind_zone4": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "wind_zone5": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "wind_zone6": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "wind_zone7": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "wind_zone8": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "wind_zone9": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "wind_zone10": {
+  "test_start": 16800,
+  "n_test_days": 31,
+  "n_total": 17544
+ },
+ "solar_zone1": {
+  "test_start": 18984,
+  "n_test_days": 30,
+  "n_total": 19704
+ },
+ "solar_zone2": {
+  "test_start": 18984,
+  "n_test_days": 30,
+  "n_total": 19704
+ },
+ "solar_zone3": {
+  "test_start": 18984,
+  "n_test_days": 30,
+  "n_total": 19704
+ },
+ "load_zone1": {
+  "test_start": 720,
+  "n_test_days": 31,
+  "n_total": 1464
+ },
+ "price_zone1": {
+  "test_start": 25224,
+  "n_test_days": 31,
+  "n_total": 25968
+ }
+}

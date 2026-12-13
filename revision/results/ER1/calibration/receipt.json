@@ -1,0 +1,40 @@
+{
+  "device": [
+    "cuda:0"
+  ],
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "timesfm": "2.0.2",
+  "torch": "2.8.0+cu128",
+  "checkpoint": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "weight_sha256": "2f776efe6245e42b24bc4153ffdf61810140210e4bd3b01fb21f7aa779ab6ce8",
+  "implementation_sha256": "3a84b663db6dc163fe30370181397c6752b952d071811643e1bc06c423ab7b7a",
+  "input_sha256": "e095b3823ddcfd3844f9ef2b7f433f7dd44e9c2e41baab7cccbd807a2bb36910",
+  "raw_sha256": "6c6f0f371d3c99a419ad74dda2a980091b357f264315c67d717774ad6da9ccc7",
+  "seconds": 41.976691484451294,
+  "config": {
+    "max_context": 192,
+    "max_horizon": 64,
+    "normalize_inputs": false,
+    "use_continuous_quantile_head": true,
+    "force_flip_invariance": true,
+    "infer_is_positive": true,
+    "fix_quantile_crossing": true,
+    "per_core_batch_size": 32
+  },
+  "effective_config": {
+    "max_context": 192,
+    "max_horizon": 128,
+    "normalize_inputs": false,
+    "window_size": 0,
+    "per_core_batch_size": 32,
+    "use_continuous_quantile_head": true,
+    "force_flip_invariance": true,
+    "infer_is_positive": true,
+    "fix_quantile_crossing": true,
+    "return_backcast": false
+  },
+  "windows": 440,
+  "dtype": "float32",
+  "context": 168,
+  "horizon": 24
+}

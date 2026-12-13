@@ -1,0 +1,19 @@
+analysis,T5S,T5B,BS,BB,TF,C2,TR,MS,MB,scope
+Point scores and cross-region transfer,5,5,1,1,1,1,1,5,5,11 series-year cells per checkpoint
+GEFCom pinball (9 deciles),5,5,1,1,1,1,1,5,5,"15 zones; wind 10, solar 3, load 1, price 1"
+GEFCom 99-quantile scores,5,5,--,--,--,--,--,5,5,Empirical quantiles from 500 paths
+Interval / bias / PIT diagnostics,5,5,1,1,1,1,1,5,5,TimesFM deciles used only for diagnostics
+Point comparisons,5,5,1,1,1,1,1,5,5,Available references explicitly recorded
+T5 seed sensitivity,5,5,R,R,R,--,--,--,--,Only T5 varies; includes available non-TSFM references
+Normalization: full Elia checks,A,A,A,A,S,--,--,--,--,Four checkpoints x eight Elia cells; TF smoke check only
+Context length: 24/72/168/336 h,--,--,A,--,A,--,--,--,--,Three Elia series in 2024
+Example week / monthly skill,--,--,--,A,A,--,--,--,--,BB on Elia load; TF on Elia offshore wind
+TSO fusion and cutoff,--,--,--,A,A,--,--,--,--,BB and TF; controls use non-TSFM components
+Rolling post-hoc corrections,A,--,A,--,A,--,--,--,--,36 Elia corrections in 2024
+Paired size analysis,5,5,1,1,--,--,--,5,5,Within-family small/base pairs only
+"Local models, single run",R,R,R,R,R,--,--,--,--,"T5, Bolt and TimesFM subset"
+"LSTM curves, nine references",R,R,R,R,R,R,R,R,R,Five LSTM seeds x five lengths x eight test cells
+Own-release point subsets,5,5,1,1,1,1,1,5,5,84 eligible checkpoint-series-year mean cells
+Annual / same-season DID,R,R,R,R,T,--,--,--,--,TF versus T5 and Bolt
+Corpus / release audit,Y,Y,Y,Y,Y,Y,Y,Y,Y,Public primary-source disclosure audit
+Pinball block intervals,5,5,1,1,--,1,1,5,5,Requires original day-level quantiles

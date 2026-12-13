@@ -1,0 +1,48 @@
+{
+  "config": {
+    "protocol_version": 1,
+    "series": "solar",
+    "train_len": "3y",
+    "seed": 2,
+    "train_start": "2020-01-01",
+    "train_end": "2022-12-31",
+    "validation_year": 2023,
+    "test_years": [
+      2024,
+      2025
+    ],
+    "device": "cpu",
+    "hidden": 128,
+    "layers": 2,
+    "dropout": 0.2,
+    "batch_size": 256,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "max_epochs": 60,
+    "early_stop_patience": 6,
+    "early_stop_min_delta": 1e-05,
+    "threads": 4,
+    "versions": {
+      "torch": "2.13.0+cpu",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3"
+    },
+    "source_sha256": {
+      "e4_learning_curve.py": "93eb4b7adf964d27ab0956c8c248971a3e12c26b33c5101f950e9b78565ae6b6",
+      "common.py": "158c3b9f5969c81a2167faf2621e4ca0a4fe87285505cc8b3652e21ddf304206",
+      "train_univar_lstm.py": "84153e97a995bdfdc9278f38356839ee0a6be4162624e37ef0c0afdf47481b0c",
+      "elia_solar_hourly.csv": "fbbf2c5d9f7e618a812982c9e68940ca981b24826a39d0f1f87dbd98cc9321b5"
+    }
+  },
+  "epochs": 13,
+  "best_validation_mse": 0.38273945450782776,
+  "training_seconds": 865.3569149000105,
+  "n_train": 22466,
+  "output_sha256": {
+    "metrics.csv": "518c6c7f6e0b438c57472a2e79825f48845de19226bb824fde8a13c280c3a0ed",
+    "comparisons.csv": "fb75eba4c34751bf625007b3bd0225e5c85ee69226ff63d573d7bdf4d15b4ca3",
+    "predictions_2024.csv": "525db4709d78a07951db1e926dfb618baac79e527441fa077e540e5088fcb85c",
+    "predictions_2025.csv": "e08fd47aef5d09c674adf8be1a6fa6730f19b8a6b86fc0c522dd3629ac4bb4bd",
+    "best_model.pt": "7a2bbae919d01ced3acd2319a6cd13b980480e207c5ad8fd1de8e41fa20532b6"
+  }
+}

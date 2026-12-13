@@ -1,0 +1,51 @@
+model,package_or_setting,value
+chronos2,Python,3.12.3
+chronos2,GPU,NVIDIA GeForce RTX 4080 SUPER
+chronos2,dtype,float32
+chronos2,CUDA,12.8
+chronos2,chronos-forecasting,2.3.1
+chronos2,huggingface-hub,1.25.1
+chronos2,numpy,2.2.6
+chronos2,pandas,2.3.3
+chronos2,scipy,1.15.3
+chronos2,torch,2.8.0+cu128
+chronos2,transformers,5.14.1
+tirex,Python,3.12.3
+tirex,GPU,NVIDIA GeForce RTX 4080 SUPER
+tirex,dtype,float32
+tirex,CUDA,12.1
+tirex,gluonts,0.14.4
+tirex,huggingface-hub,0.36.0
+tirex,lightning,2.6.6
+tirex,numpy,1.26.4
+tirex,pandas,2.1.4
+tirex,scipy,1.11.4
+tirex,tirex-ts,1.4.2
+tirex,torch,2.4.1+cu121
+tirex,uni2ts,2.0.0
+moirai-small,Python,3.12.3
+moirai-small,GPU,NVIDIA GeForce RTX 4080 SUPER
+moirai-small,dtype,float32
+moirai-small,CUDA,12.1
+moirai-small,gluonts,0.14.4
+moirai-small,huggingface-hub,0.36.0
+moirai-small,lightning,2.6.6
+moirai-small,numpy,1.26.4
+moirai-small,pandas,2.1.4
+moirai-small,scipy,1.11.4
+moirai-small,tirex-ts,1.4.2
+moirai-small,torch,2.4.1+cu121
+moirai-small,uni2ts,2.0.0
+moirai-base,Python,3.12.3
+moirai-base,GPU,NVIDIA GeForce RTX 4080 SUPER
+moirai-base,dtype,float32
+moirai-base,CUDA,12.1
+moirai-base,gluonts,0.14.4
+moirai-base,huggingface-hub,0.36.0
+moirai-base,lightning,2.6.6
+moirai-base,numpy,1.26.4
+moirai-base,pandas,2.1.4
+moirai-base,scipy,1.11.4
+moirai-base,tirex-ts,1.4.2
+moirai-base,torch,2.4.1+cu121
+moirai-base,uni2ts,2.0.0

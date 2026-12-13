@@ -1,0 +1,60 @@
+{
+  "status": "verified_dates_waiting_GPU_full_predictions",
+  "analysis": "not_run",
+  "verified_configurations": 4,
+  "configurations": [
+    {
+      "config_id": "primary_conservative",
+      "analysis_role": "primary",
+      "dates": {
+        "chronos2": "2025-10-30",
+        "moirai-small": "2024-06-14",
+        "moirai-base": "2024-06-14",
+        "tirex": "2025-05-29"
+      },
+      "path": "revision/results/p2/analysis/release_dates_T14_primary.json"
+    },
+    {
+      "config_id": "chronos2_blog_20251020",
+      "analysis_role": "sensitivity",
+      "dates": {
+        "chronos2": "2025-10-20",
+        "moirai-small": "2024-06-14",
+        "moirai-base": "2024-06-14",
+        "tirex": "2025-05-29"
+      },
+      "path": "revision/results/p2/analysis/release_dates_T14_chronos2_blog.json"
+    },
+    {
+      "config_id": "tirex_hf_20250526",
+      "analysis_role": "sensitivity",
+      "dates": {
+        "chronos2": "2025-10-30",
+        "moirai-small": "2024-06-14",
+        "moirai-base": "2024-06-14",
+        "tirex": "2025-05-26"
+      },
+      "path": "revision/results/p2/analysis/release_dates_T14_tirex_hf.json"
+    },
+    {
+      "config_id": "chronos2_paper_20251017",
+      "analysis_role": "sensitivity",
+      "dates": {
+        "chronos2": "2025-10-17",
+        "moirai-small": "2024-06-14",
+        "moirai-base": "2024-06-14",
+        "tirex": "2025-05-29"
+      },
+      "path": "revision/results/p2/analysis/release_dates_T14_chronos2_paper.json"
+    }
+  ],
+  "source_sha256": {
+    "revision/results/p2/analysis/release_dates_T14_primary.json": "cc1b90272fcfe7dbe38bad88eacc7175370748c4a53036d1043f8319727951c1",
+    "revision/reports/T14_report.md": "524b8e48a7937a7135eac20fedff44a2aef18bd8e7f3fed660a80cbc6dc31a6f",
+    "revision/reports/T14/pretraining_corpora_p2.md": "43627135a4d84670d3aabb7799db4035d01abbe6c41b6962d540194d81949d4d",
+    "revision/results/p2/analysis/release_dates_T14_chronos2_blog.json": "1ef0dd2eb3ac84b2cab098f8527074084db120b34ad6c918fd54db0f388bc815",
+    "revision/results/p2/analysis/release_dates_T14_tirex_hf.json": "136a8373d6463dd07d0ec80246c4ef7009dccb2c1e01f406da150f9ed01d99ac",
+    "revision/results/p2/analysis/release_dates_T14_chronos2_paper.json": "8ab194c01931c83eddcafae9ba4a17dd5b7fc266063c54f9be8fedca8e9f0892"
+  },
+  "timestamp": "2026-12-06T04:05:17.473453+00:00"
+}

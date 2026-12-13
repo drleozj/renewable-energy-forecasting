@@ -1,0 +1,19 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/gefcom__wind__zone4/artifact.npz",
+  "artifact_sha256": "aca0a77af3c7924b15cae436e6b45568720af2e09dee3686908051db44611c5d",
+  "completed_at": "2026-12-06T04:58:45.857923+00:00",
+  "domain": "gefcom",
+  "inference_seconds": 1.102389681909699,
+  "input_sha256": "9d7b0d3bcb0f9e775646a0cd914e1e98a41181d5bf98680f24400d4070654eb0",
+  "job_id": "gefcom__wind__zone4",
+  "metrics_sha256": "1b0dd223d9e47f46b09649846f30138dc492111f78cc5f627025c16cbd722189",
+  "model": "chronos2",
+  "n_windows": 30,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/protocol.json",
+  "protocol_sha256": "72c6a219cee9e3961525c701c24978969c604f4b7748046732f522229c722d3c",
+  "seed": 42,
+  "series": "wind",
+  "status": "completed",
+  "year": 0,
+  "zone": 4
+}

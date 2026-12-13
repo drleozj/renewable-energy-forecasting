@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/moirai-base/seed_1/point__wind__2024/artifact.npz",
+  "artifact_sha256": "78ea0aa7a61fe1e37f2a5acecdd109e895f0510c96e82e5ecaa319cafeb1eff6",
+  "completed_at": "2026-12-06T06:18:57.131604+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/moirai-base/seed_1/moirai-base_wind_2024_raw.csv",
+  "csv_sha256": "3460333214f6203220f322dda182987e380154308c571fd6a98dd8433a5bb224",
+  "domain": "point",
+  "inference_seconds": 173.94001692673191,
+  "input_sha256": "3be10cd4ef7b026a62e56d67346a058a5492aa244f199ae45defa715a21e35af",
+  "job_id": "point__wind__2024",
+  "metrics_sha256": "15cc6118d97bf90fa92f94758298b1009b77cbe9f69cadc89631456dd8a1da3c",
+  "model": "moirai-base",
+  "n_windows": 366,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/moirai-base/seed_1/protocol.json",
+  "protocol_sha256": "bf05428572a55efc58e4464123bb59b3840bccb7784fa9213ad4b0f11f9596fc",
+  "seed": 1,
+  "series": "wind",
+  "status": "completed",
+  "year": 2024,
+  "zone": 0
+}

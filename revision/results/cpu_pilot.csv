@@ -1,0 +1,13 @@
+model,protocol,window,seconds,load_seconds,threads,seed,finite,checkpoint
+chronos-small,GEFCom_500,0,7.924617599928752,10.560220199869946,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-small\snapshots\a971ba21945c4f1796b17a91fe69214b5f4ad472
+chronos-small,GEFCom_500,1,7.884182000067085,10.560220199869946,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-small\snapshots\a971ba21945c4f1796b17a91fe69214b5f4ad472
+chronos-small,GEFCom_500,2,8.530720700044185,10.560220199869946,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-small\snapshots\a971ba21945c4f1796b17a91fe69214b5f4ad472
+chronos-small,Elia_20,0,0.922052500071004,10.560220199869946,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-small\snapshots\a971ba21945c4f1796b17a91fe69214b5f4ad472
+chronos-small,Elia_20,1,0.626557599985972,10.560220199869946,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-small\snapshots\a971ba21945c4f1796b17a91fe69214b5f4ad472
+chronos-small,Elia_20,2,0.6185045000165701,10.560220199869946,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-small\snapshots\a971ba21945c4f1796b17a91fe69214b5f4ad472
+chronos-base,GEFCom_500,0,29.20583270001225,0.183505600085482,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-base\snapshots\ad294eaacead15db499b740ea4122266dd2a81a2
+chronos-base,GEFCom_500,1,25.471963200019673,0.183505600085482,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-base\snapshots\ad294eaacead15db499b740ea4122266dd2a81a2
+chronos-base,GEFCom_500,2,26.123130300082266,0.183505600085482,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-base\snapshots\ad294eaacead15db499b740ea4122266dd2a81a2
+chronos-base,Elia_20,0,2.351554299937561,0.183505600085482,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-base\snapshots\ad294eaacead15db499b740ea4122266dd2a81a2
+chronos-base,Elia_20,1,2.2631711000576615,0.183505600085482,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-base\snapshots\ad294eaacead15db499b740ea4122266dd2a81a2
+chronos-base,Elia_20,2,1.9020081998314708,0.183505600085482,8,42,True,~\.cache\huggingface\hub\models--amazon--chronos-t5-base\snapshots\ad294eaacead15db499b740ea4122266dd2a81a2

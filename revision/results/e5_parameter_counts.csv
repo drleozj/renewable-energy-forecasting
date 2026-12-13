@@ -1,0 +1,5 @@
+model,task,parameter_count,source_file
+UnivarLSTM,solar,202264,IJEPES/orginal/code/data/results_extended/univarlstm_solar.pt
+UnivarLSTM,wind,202264,IJEPES/orginal/code/data/results_extended/univarlstm_wind.pt
+UnivarLSTM,wind_total,202264,IJEPES/orginal/code/data/results_extended/univarlstm_wind_total.pt
+UnivarLSTM,load,202264,IJEPES/orginal/code/data/results_extended/univarlstm_load.pt

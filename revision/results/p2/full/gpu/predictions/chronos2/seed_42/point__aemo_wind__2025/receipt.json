@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/point__aemo_wind__2025/artifact.npz",
+  "artifact_sha256": "046172e7fb9305ad3fbe621e51be7b708d3f648af8c52ee4df4a54c6dc395de5",
+  "completed_at": "2026-12-06T04:58:20.398866+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/chronos2/seed_42/chronos2_aemo_wind_2025_raw.csv",
+  "csv_sha256": "0709d22f43a7b46c32f2240f0109337341903adaec7a94f7bc51b3e5e7e40336",
+  "domain": "point",
+  "inference_seconds": 13.285179735103156,
+  "input_sha256": "516a9568d9506f134ca77e8ee434422ab306e30fd8ed57afba6adcf0a1c7bc7b",
+  "job_id": "point__aemo_wind__2025",
+  "metrics_sha256": "b6a3930c0fa3545ccdb7bc0f136445a248acd7c76bb8de0f08616745bf5d3dc1",
+  "model": "chronos2",
+  "n_windows": 365,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/protocol.json",
+  "protocol_sha256": "72c6a219cee9e3961525c701c24978969c604f4b7748046732f522229c722d3c",
+  "seed": 42,
+  "series": "aemo_wind",
+  "status": "completed",
+  "year": 2025,
+  "zone": 0
+}

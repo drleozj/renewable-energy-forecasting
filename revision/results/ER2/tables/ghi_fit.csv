@@ -1,0 +1,2 @@
+raw_hourly_ghi_2024,valid_hourly_ghi_2024,paired_2024,fit_hours,boundary_in_fit,interpolated_fit,slope,test_missing_ghi,test_rmse
+8628,8639,8590,3170,False,5,0.21023776978591108,503,30.392484545963203

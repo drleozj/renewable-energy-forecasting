@@ -1,0 +1,163 @@
+{
+  "adapter": {
+    "checkpoint": {
+      "files": [
+        {
+          "bytes": 141230262,
+          "file": "model.ckpt",
+          "sha256": "b8c3f5a036c63272ce4b91c00187e26922a394cb6cb49d4e16db070ad0422314"
+        }
+      ],
+      "metadata_sources": [
+        "https://huggingface.co/NX-AI/TiRex/commit/43ebaaff068c1390785c387b3e5178df3f4c92ca",
+        "https://huggingface.co/NX-AI/TiRex/raw/main/model.ckpt"
+      ],
+      "note": "Commit and LFS pointer verified through official web pages; direct Hub metadata API timed out.",
+      "repo": "NX-AI/TiRex",
+      "revision": "43ebaaff068c1390785c387b3e5178df3f4c92ca"
+    },
+    "checkpoint_manifest_sha256": "0b9a409a02cf910de08d8e065d9b9448c0efa5fe205e6abd5a72dba0164cc963",
+    "checkpoint_path": "PROJECT_ROOT/revision/results/p2/downloads/models/tirex",
+    "configuration": {
+      "backend": "torch",
+      "batch_size": 1,
+      "compile": false,
+      "input_patch_size": 32,
+      "max_accelerated_rollout_steps": 1,
+      "padding": "fixed_training_length",
+      "training_padding_length": 2048
+    },
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_runtime": {
+      "autocast": false,
+      "cublas_workspace_config": ":4096:8",
+      "cuda_runtime": "12.1",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "cudnn_tf32": false,
+      "cudnn_version": 90100,
+      "deterministic_algorithms": true,
+      "deterministic_warn_only": false,
+      "device": "cuda",
+      "dtype": "float32",
+      "float32_matmul_precision": "highest",
+      "gpu_code_sha256": {
+        "full_model_adapter.py": "381f720dbefccd04a6517ded1ffce11816ba778e0917758f72baf284817993a0",
+        "full_runner.py": "4216b8040cf3924dc51891300f056cb4092c73948ba1bf932787263a6ddc42e6",
+        "gpu_determinism.py": "a165266cf82df09c9e52eda782a73fd52f7d26af755dab503de4f3bf49f53db6",
+        "gpu_runner.py": "7b969278b1eecb3f1d88cf88833636e575e6a0d27890929a6afe005a4739246c",
+        "gpu_runtime.py": "f696955046329d3231b3a6754417874bb988b9c51aa210e69a18b9a7ee1524e8",
+        "gpu_supervisor.py": "798e4b3290e9067737abea0bfcb874d9e7875c82a819c3f8333c772943072bd6"
+      },
+      "gpu_compute_capability": [
+        8,
+        9
+      ],
+      "gpu_name": "NVIDIA GeForce RTX 4080 SUPER",
+      "gpu_total_memory_bytes": 33796456448,
+      "matmul_tf32": false,
+      "nvidia_smi": "GPU-REDACTED, NVIDIA GeForce RTX 4080 SUPER, 595.71.05, 32760",
+      "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+      "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+      "sdpa": "math_only",
+      "threads": 8,
+      "torch_version": "2.4.1+cu121"
+    },
+    "implementation_file": "PROJECT_ROOT/envs/moirai_tirex/lib/python3.12/site-packages/tirex/models/tirex.py",
+    "implementation_sha256": "c2d763add1354eea2e788be194a7fe75e2c7de82b242e1a6776935e4ccbb4960",
+    "model": "tirex",
+    "model_id": "NX-AI/TiRex",
+    "native_quantiles": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "parameter_count": 35291200,
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "threads": 8,
+    "versions": {
+      "gluonts": "0.14.4",
+      "huggingface-hub": "0.36.0",
+      "lightning": "2.6.6",
+      "numpy": "1.26.4",
+      "pandas": "2.1.4",
+      "scipy": "1.11.4",
+      "tirex-ts": "1.4.2",
+      "torch": "2.4.1+cu121",
+      "uni2ts": "2.0.0"
+    }
+  },
+  "batch_size": 1,
+  "code_sha256": {
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/common.py": "158c3b9f5969c81a2167faf2621e4ca0a4fe87285505cc8b3652e21ddf304206",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/full_model_adapter.py": "381f720dbefccd04a6517ded1ffce11816ba778e0917758f72baf284817993a0",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/full_runner.py": "4216b8040cf3924dc51891300f056cb4092c73948ba1bf932787263a6ddc42e6",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/gpu_determinism.py": "a165266cf82df09c9e52eda782a73fd52f7d26af755dab503de4f3bf49f53db6",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/gpu_runner.py": "7b969278b1eecb3f1d88cf88833636e575e6a0d27890929a6afe005a4739246c",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/gpu_runtime.py": "f696955046329d3231b3a6754417874bb988b9c51aa210e69a18b9a7ee1524e8",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/gpu_supervisor.py": "798e4b3290e9067737abea0bfcb874d9e7875c82a819c3f8333c772943072bd6",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/run_chronos_elia.py": "16873c115936c8db4251de46d297302cbbce62de705374a847914d5b11cdd6f8",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/run_gefcom_tsfm.py": "95412ef487bef07d6e74df08ae6eaca5509b3148f4fe70554de58ec4cafe2aa5"
+  },
+  "context": 168,
+  "covariates": false,
+  "determinism_gate_sha256": "babdcebf125370943fac8064aa034927c4f259a79c93e524bc26d4b3da45d25a",
+  "execution_family": "gpu_separate_full_rerun",
+  "fine_tuning": false,
+  "gpu_runtime": {
+    "autocast": false,
+    "cublas_workspace_config": ":4096:8",
+    "cuda_runtime": "12.1",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cudnn_tf32": false,
+    "cudnn_version": 90100,
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": false,
+    "device": "cuda",
+    "dtype": "float32",
+    "float32_matmul_precision": "highest",
+    "gpu_code_sha256": {
+      "full_model_adapter.py": "381f720dbefccd04a6517ded1ffce11816ba778e0917758f72baf284817993a0",
+      "full_runner.py": "4216b8040cf3924dc51891300f056cb4092c73948ba1bf932787263a6ddc42e6",
+      "gpu_determinism.py": "a165266cf82df09c9e52eda782a73fd52f7d26af755dab503de4f3bf49f53db6",
+      "gpu_runner.py": "7b969278b1eecb3f1d88cf88833636e575e6a0d27890929a6afe005a4739246c",
+      "gpu_runtime.py": "f696955046329d3231b3a6754417874bb988b9c51aa210e69a18b9a7ee1524e8",
+      "gpu_supervisor.py": "798e4b3290e9067737abea0bfcb874d9e7875c82a819c3f8333c772943072bd6"
+    },
+    "gpu_compute_capability": [
+      8,
+      9
+    ],
+    "gpu_name": "NVIDIA GeForce RTX 4080 SUPER",
+    "gpu_total_memory_bytes": 33796456448,
+    "matmul_tf32": false,
+    "nvidia_smi": "GPU-REDACTED, NVIDIA GeForce RTX 4080 SUPER, 595.71.05, 32760",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+    "sdpa": "math_only",
+    "threads": 8,
+    "torch_version": "2.4.1+cu121"
+  },
+  "gpu_timing_receipt_sha256": "510984e614c0f30cdce57d6188d9b6014f6b0ae42e9963243d53a7df7327d2eb",
+  "horizon": 24,
+  "input_manifest": "revision/results/p2/full/input/manifest.json",
+  "input_manifest_sha256": "311170f8144f0b37c752f5793bde0cdb10fb81435edf233e139fba9b992b95ce",
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "point_samples": 0,
+  "probability_samples": 0,
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "schema": 1,
+  "seed": 42,
+  "seed_reset": "after_model_initialization; point each series/year; GEF each track, continuous across zones",
+  "univariate": true
+}

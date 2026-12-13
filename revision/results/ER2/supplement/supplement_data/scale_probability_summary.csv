@@ -1,0 +1,13 @@
+model,family,track,n_seeds,seeds,seed_sd_definition,delta_pinball_skill_base_minus_small_mean,delta_pinball_skill_base_minus_small_sd
+moirai-base,MOIRAI,wind,5,42;1;2;3;4,sample_SD_ddof1; missing for deterministic single run,0.004975848030300646,0.0010608372372263902
+moirai-base,MOIRAI,solar,5,42;1;2;3;4,sample_SD_ddof1; missing for deterministic single run,0.051347244090808,0.00301014993226262
+moirai-base,MOIRAI,load,5,42;1;2;3;4,sample_SD_ddof1; missing for deterministic single run,-0.008366719902986408,0.0009221639260982882
+moirai-base,MOIRAI,price,5,42;1;2;3;4,sample_SD_ddof1; missing for deterministic single run,0.0565008903921965,0.0022496471574751853
+chronos-base,Chronos_T5,wind,5,42;1;2;3;4,sample_SD_ddof1; missing for deterministic single run,0.020464942534405225,0.000984256530040894
+chronos-base,Chronos_T5,solar,5,42;1;2;3;4,sample_SD_ddof1; missing for deterministic single run,-0.010324858920861569,0.003132533861815579
+chronos-base,Chronos_T5,load,5,42;1;2;3;4,sample_SD_ddof1; missing for deterministic single run,-0.005187154803671356,0.0028538049764789486
+chronos-base,Chronos_T5,price,5,42;1;2;3;4,sample_SD_ddof1; missing for deterministic single run,-0.051264912385468334,0.0030824535434809948
+bolt-base,Chronos_Bolt,wind,1,42,sample_SD_ddof1; missing for deterministic single run,-0.026464733464083276,
+bolt-base,Chronos_Bolt,solar,1,42,sample_SD_ddof1; missing for deterministic single run,0.01296711544484666,
+bolt-base,Chronos_Bolt,load,1,42,sample_SD_ddof1; missing for deterministic single run,0.002464769629853092,
+bolt-base,Chronos_Bolt,price,1,42,sample_SD_ddof1; missing for deterministic single run,-0.010833167224775453,

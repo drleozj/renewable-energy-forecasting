@@ -1,0 +1,158 @@
+{
+  "adapter": {
+    "checkpoint": {
+      "files": [
+        {
+          "bytes": 683,
+          "file": "config.json",
+          "sha256": "4108d6cf5cb2ab27365fab7a1f348f5e908d78e59e8341d79d62070ab9328efc"
+        },
+        {
+          "bytes": 365449072,
+          "file": "model.safetensors",
+          "sha256": "a533dc23e2981c558ec030d49260053b9e93d87d3deb8bf22cb158118ba29b0e"
+        }
+      ],
+      "repo": "Salesforce/moirai-1.1-R-base",
+      "revision": "a0358780de4cdd7ac7963b12ae9985d225d55026"
+    },
+    "checkpoint_manifest_sha256": "7d413e5c379ebfa0d5b14239ab2c416196ac1cb59e1da105093354457071274d",
+    "checkpoint_path": "PROJECT_ROOT/revision/results/p2/downloads/models/moirai-base",
+    "configuration": {
+      "actual_history_values": 168,
+      "context_length": 168,
+      "internal_past_length": 192,
+      "missing_left_padding": 24,
+      "patch_size": "auto",
+      "point_num_samples": 20,
+      "probability_num_samples": 500,
+      "selection_validation": "last 24 observations within the supplied history"
+    },
+    "device": "cuda",
+    "dtype": "float32",
+    "gpu_runtime": {
+      "autocast": false,
+      "cublas_workspace_config": ":4096:8",
+      "cuda_runtime": "12.1",
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "cudnn_tf32": false,
+      "cudnn_version": 90100,
+      "deterministic_algorithms": true,
+      "deterministic_warn_only": true,
+      "device": "cuda",
+      "dtype": "float32",
+      "float32_matmul_precision": "highest",
+      "gpu_code_sha256": {
+        "full_model_adapter.py": "381f720dbefccd04a6517ded1ffce11816ba778e0917758f72baf284817993a0",
+        "full_runner.py": "4216b8040cf3924dc51891300f056cb4092c73948ba1bf932787263a6ddc42e6",
+        "gpu_determinism.py": "a165266cf82df09c9e52eda782a73fd52f7d26af755dab503de4f3bf49f53db6",
+        "gpu_runner.py": "7b969278b1eecb3f1d88cf88833636e575e6a0d27890929a6afe005a4739246c",
+        "gpu_runtime.py": "f696955046329d3231b3a6754417874bb988b9c51aa210e69a18b9a7ee1524e8",
+        "gpu_supervisor.py": "798e4b3290e9067737abea0bfcb874d9e7875c82a819c3f8333c772943072bd6"
+      },
+      "gpu_compute_capability": [
+        8,
+        9
+      ],
+      "gpu_name": "NVIDIA GeForce RTX 4080 SUPER",
+      "gpu_total_memory_bytes": 33796456448,
+      "known_nondeterministic_operation": "cumsum_cuda_kernel used by categorical sampling",
+      "limitation": "exact reproducibility tested empirically, not universally guaranteed",
+      "matmul_tf32": false,
+      "nvidia_smi": "GPU-REDACTED, NVIDIA GeForce RTX 4080 SUPER, 595.71.05, 32760",
+      "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+      "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+      "sdpa": "math_only",
+      "threads": 8,
+      "torch_version": "2.4.1+cu121"
+    },
+    "implementation_file": "PROJECT_ROOT/envs/moirai_tirex/lib/python3.12/site-packages/uni2ts/model/moirai/forecast.py",
+    "implementation_sha256": "ed03dca4076b2329b2785d17dbe7ca8ab86d3cac28c2ab6f918c7da1ee642e20",
+    "model": "moirai-base",
+    "model_id": "Salesforce/moirai-1.1-R-base",
+    "native_quantiles": null,
+    "parameter_count": 91357728,
+    "parameter_devices": [
+      "cuda:0"
+    ],
+    "threads": 8,
+    "versions": {
+      "gluonts": "0.14.4",
+      "huggingface-hub": "0.36.0",
+      "lightning": "2.6.6",
+      "numpy": "1.26.4",
+      "pandas": "2.1.4",
+      "scipy": "1.11.4",
+      "tirex-ts": "1.4.2",
+      "torch": "2.4.1+cu121",
+      "uni2ts": "2.0.0"
+    }
+  },
+  "batch_size": 1,
+  "code_sha256": {
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/common.py": "158c3b9f5969c81a2167faf2621e4ca0a4fe87285505cc8b3652e21ddf304206",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/full_model_adapter.py": "381f720dbefccd04a6517ded1ffce11816ba778e0917758f72baf284817993a0",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/full_runner.py": "4216b8040cf3924dc51891300f056cb4092c73948ba1bf932787263a6ddc42e6",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/gpu_determinism.py": "a165266cf82df09c9e52eda782a73fd52f7d26af755dab503de4f3bf49f53db6",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/gpu_runner.py": "7b969278b1eecb3f1d88cf88833636e575e6a0d27890929a6afe005a4739246c",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/gpu_runtime.py": "f696955046329d3231b3a6754417874bb988b9c51aa210e69a18b9a7ee1524e8",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/revision/p2/gpu_supervisor.py": "798e4b3290e9067737abea0bfcb874d9e7875c82a819c3f8333c772943072bd6",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/run_chronos_elia.py": "16873c115936c8db4251de46d297302cbbce62de705374a847914d5b11cdd6f8",
+    "IJEPES/orginal/code/experiments/tsfm_benchmark/run_gefcom_tsfm.py": "95412ef487bef07d6e74df08ae6eaca5509b3148f4fe70554de58ec4cafe2aa5"
+  },
+  "context": 168,
+  "covariates": false,
+  "determinism_gate_sha256": "babdcebf125370943fac8064aa034927c4f259a79c93e524bc26d4b3da45d25a",
+  "execution_family": "gpu_separate_full_rerun",
+  "fine_tuning": false,
+  "gpu_runtime": {
+    "autocast": false,
+    "cublas_workspace_config": ":4096:8",
+    "cuda_runtime": "12.1",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cudnn_tf32": false,
+    "cudnn_version": 90100,
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": true,
+    "device": "cuda",
+    "dtype": "float32",
+    "float32_matmul_precision": "highest",
+    "gpu_code_sha256": {
+      "full_model_adapter.py": "381f720dbefccd04a6517ded1ffce11816ba778e0917758f72baf284817993a0",
+      "full_runner.py": "4216b8040cf3924dc51891300f056cb4092c73948ba1bf932787263a6ddc42e6",
+      "gpu_determinism.py": "a165266cf82df09c9e52eda782a73fd52f7d26af755dab503de4f3bf49f53db6",
+      "gpu_runner.py": "7b969278b1eecb3f1d88cf88833636e575e6a0d27890929a6afe005a4739246c",
+      "gpu_runtime.py": "f696955046329d3231b3a6754417874bb988b9c51aa210e69a18b9a7ee1524e8",
+      "gpu_supervisor.py": "798e4b3290e9067737abea0bfcb874d9e7875c82a819c3f8333c772943072bd6"
+    },
+    "gpu_compute_capability": [
+      8,
+      9
+    ],
+    "gpu_name": "NVIDIA GeForce RTX 4080 SUPER",
+    "gpu_total_memory_bytes": 33796456448,
+    "known_nondeterministic_operation": "cumsum_cuda_kernel used by categorical sampling",
+    "limitation": "exact reproducibility tested empirically, not universally guaranteed",
+    "matmul_tf32": false,
+    "nvidia_smi": "GPU-REDACTED, NVIDIA GeForce RTX 4080 SUPER, 595.71.05, 32760",
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+    "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+    "sdpa": "math_only",
+    "threads": 8,
+    "torch_version": "2.4.1+cu121"
+  },
+  "gpu_timing_receipt_sha256": "594618404145feb2a1e5f45e34487b07ffdac27285872fc9bb7e79c88623e3a2",
+  "horizon": 24,
+  "input_manifest": "revision/results/p2/full/input/manifest.json",
+  "input_manifest_sha256": "311170f8144f0b37c752f5793bde0cdb10fb81435edf233e139fba9b992b95ce",
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "point_samples": 20,
+  "probability_samples": 500,
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "schema": 1,
+  "seed": 3,
+  "seed_reset": "after_model_initialization; point each series/year; GEF each track, continuous across zones",
+  "univariate": true
+}

@@ -1,0 +1,11 @@
+setting,univarlstm,era5_networks
+Input,168 h of one target series,"24 h of 11 ERA5 channels, historical or concurrent with the forecast in the oracle runs"
+Output,Next 24 h of the same series,"24 h jointly for solar, offshore wind, total wind and load"
+Architecture,"Two 128-unit LSTM layers, dropout 0.2, linear output","CNN--LSTM uses 64/128/256 filters. LSTM--Attention uses 64/128 filters, bidirectional recurrence and four attention heads. Both use two 128-unit layers and dropout 0.1."
+Training origins,"Hourly within the final 3, 6, 12, 24 or 36 months through December 2022","Hourly from 1 June 2020 through 31 December 2022, selected by origin date"
+Validation,Daily origins in 2023,Daily origins in 2023
+Training loss,Mean squared error,Mean squared error
+Optimizer,"Adam, learning rate 0.001","AdamW, learning rate 0.001"
+Batch and limit,"256 samples, up to 60 epochs","64 samples, up to 40 epochs"
+Early stopping,Patience of 6 epochs,Patience of 5 epochs
+Standardization,"One mean and SD over the stacked training contexts, also used for targets",Per-channel mean and SD across grid cells and time at 24 h strides in training. Separate target statistics over all available pre-2023 hours. Add 0.000001 to each SD.

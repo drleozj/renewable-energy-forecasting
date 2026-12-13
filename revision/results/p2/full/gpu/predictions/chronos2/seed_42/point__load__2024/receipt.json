@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/point__load__2024/artifact.npz",
+  "artifact_sha256": "be8ebb1df8abb0ea464e5ca34690a57d7b4b55cddc9867dcf49c7050e53f1de2",
+  "completed_at": "2026-12-06T04:57:22.072729+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/chronos2/seed_42/chronos2_load_2024_raw.csv",
+  "csv_sha256": "bf382ceb3549493f84c20561308fba388afa13d284d8deb8846555a1f8bababb",
+  "domain": "point",
+  "inference_seconds": 13.16417625109898,
+  "input_sha256": "b0871b91ed497f935f0adf95fbed5647b02e9a9b4a7b86a929ea908db82d49e5",
+  "job_id": "point__load__2024",
+  "metrics_sha256": "e0a302c40f39f065146b96fe820bb806a6dbeff56255eb74f415f0b993c8648f",
+  "model": "chronos2",
+  "n_windows": 366,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/protocol.json",
+  "protocol_sha256": "72c6a219cee9e3961525c701c24978969c604f4b7748046732f522229c722d3c",
+  "seed": 42,
+  "series": "load",
+  "status": "completed",
+  "year": 2024,
+  "zone": 0
+}

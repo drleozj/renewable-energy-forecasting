@@ -1,0 +1,30 @@
+{
+  "dependencies": [
+    {
+      "name": "audit_panel_alignment.py",
+      "sha256": "43958e6b49d897f326ff64e73cbed0bf057e17c06533b5b57d3dededf8111e76",
+      "bytes": 39364,
+      "role": "external local figure QA dependency; not vendored or relicensed"
+    },
+    {
+      "name": "validate_figure.py",
+      "sha256": "c548e180d31fc1557cbfcd452ab78c7a969273a80b311068aa80acfe86ecfd90",
+      "bytes": 33178,
+      "role": "external local figure QA dependency; not vendored or relicensed"
+    },
+    {
+      "name": "audit_pdf_text.py",
+      "sha256": "0b3d3e30ce9ec7191b8ba6dd053226487ab41594297005afcd127acda3b08281",
+      "bytes": 8586,
+      "role": "external local figure QA dependency; not vendored or relicensed"
+    },
+    {
+      "name": "audit_figure_collisions.py",
+      "sha256": "4bd020238a9f207c8a67c61d7209cef5959f2995a1d9cd95911d6fa93de7aa36",
+      "bytes": 27709,
+      "role": "external local figure QA dependency; not vendored or relicensed"
+    }
+  ],
+  "expected_directory": "~/.codex/skills/nature-figure/scripts",
+  "publication_payload_included": false
+}

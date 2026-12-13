@@ -1,0 +1,12 @@
+series,year,alias_merged,reason,archive_source,archive_sha256,max_abs_difference,negative_raw_values
+aemo_wind,2024,False,no archived persistence key; raw baseline is retained,,,,
+aemo_wind,2025,True,same forecast up to CSV roundoff,IJEPES/orginal/code/data/results_extended/persistence_aemo_wind_2025.csv,0133b958955e7e5a2153e42faaa9adf8c64d2fea0bceb9b676b06a8a146bdcd0,5.684341886080802e-14,0.0
+dkasc_solar,2025,True,same forecast up to CSV roundoff,IJEPES/orginal/code/data/results_extended/persistence_dkasc_solar_2025.csv,116efdb0d21697667c7c7e535c2f6e8515f76d91ff4827c428e73015eaed7546,5.684341886080802e-14,0.0
+load,2024,True,same forecast up to CSV roundoff,IJEPES/orginal/code/data/results_extended/persistence_load_2024.csv,f94e74f4a953307002e6bab11428e83997b17cad52635858139d502f79ce09b7,0.0,0.0
+load,2025,True,same forecast up to CSV roundoff,IJEPES/orginal/code/data/results_extended/persistence_load_2025.csv,463c380c26832afde9738e048d37f49a634aa79360a00e263ce2dbc114ba4db5,0.0,0.0
+solar,2024,True,same forecast up to CSV roundoff,IJEPES/orginal/code/data/results_extended/persistence_solar_2024.csv,44f50b2a31aad832d4cbdd1b690178b3a1ab3e11dfca768b77da2ffa298f0639,0.0,0.0
+solar,2025,True,same forecast up to CSV roundoff,IJEPES/orginal/code/data/results_extended/persistence_solar_2025.csv,5ce3cd863bfb6ce4914b8d45c759e5e20c4593b29415aefd9bd67c6c20c688b4,0.0,0.0
+wind,2024,False,distinct clipped and unclipped forecasts,IJEPES/orginal/code/data/results_extended/persistence_wind_2024.csv,ae6ecacf1ea3b6f911f2a7fbaf01302838e75c2a565e6f021979b29037c38cba,7.98,8.0
+wind,2025,False,distinct clipped and unclipped forecasts,IJEPES/orginal/code/data/results_extended/persistence_wind_2025.csv,db9ca4df4cf5cc2ce9ea444ee2a8b8d1d3e942e7b5759d6bc3f8078b3f580280,30.855,592.0
+wind_total,2024,True,same forecast up to CSV roundoff,IJEPES/orginal/code/data/results_extended/persistence_wind_total_2024.csv,230cba8d77215e48b4a401d11abcdc605e1e88c59511d215334843e56dfaf69f,0.0,0.0
+wind_total,2025,False,distinct clipped and unclipped forecasts,IJEPES/orginal/code/data/results_extended/persistence_wind_total_2025.csv,4aa8fe4e7fd99bee833099ed8fd3056f571065fab6534a29d6bc87597991b9ed,23.22,78.0

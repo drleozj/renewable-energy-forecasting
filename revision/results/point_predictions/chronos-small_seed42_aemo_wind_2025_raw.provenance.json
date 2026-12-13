@@ -1,0 +1,5 @@
+{
+  "source": "IJEPES\\orginal\\code\\data\\results_extended\\chronos-small_aemo_wind_2025_raw.csv",
+  "kind": "archived_seed42_reused_not_rerun",
+  "reason": "T01 E2 specifies seeds 1-4, with seed42 already archived"
+}

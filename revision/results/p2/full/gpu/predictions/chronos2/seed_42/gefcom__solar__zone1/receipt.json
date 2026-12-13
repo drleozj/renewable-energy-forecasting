@@ -1,0 +1,19 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/gefcom__solar__zone1/artifact.npz",
+  "artifact_sha256": "e773f946255556a6d37c5e039056dc75a1129ac5787680c35c434fcd8c0a9572",
+  "completed_at": "2026-12-06T04:58:56.730902+00:00",
+  "domain": "gefcom",
+  "inference_seconds": 1.1312226498848759,
+  "input_sha256": "2a64f9804de0d30803e114095c7c21da41e92557fc3fce929a76fecb0733be10",
+  "job_id": "gefcom__solar__zone1",
+  "metrics_sha256": "a7fbdf0cdc49e3a9d66f2d063bdb1e5d07aa2be602fe91ee79ea71b742fe96ad",
+  "model": "chronos2",
+  "n_windows": 30,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/chronos2/seed_42/protocol.json",
+  "protocol_sha256": "72c6a219cee9e3961525c701c24978969c604f4b7748046732f522229c722d3c",
+  "seed": 42,
+  "series": "solar",
+  "status": "completed",
+  "year": 0,
+  "zone": 1
+}

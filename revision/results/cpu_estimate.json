@@ -1,0 +1,28 @@
+{
+  "gef_windows_per_seed_model": 440,
+  "point_counts": {
+    "wind_2024": 366,
+    "wind_2025": 364,
+    "load_2024": 366,
+    "load_2025": 364,
+    "solar_2024": 366,
+    "solar_2025": 364,
+    "wind_total_2024": 366,
+    "wind_total_2025": 364,
+    "aemo_wind_2024": 366,
+    "aemo_wind_2025": 365,
+    "dkasc_solar_2025": 365
+  },
+  "threads": 8,
+  "versions": {
+    "torch": "2.13.0+cpu",
+    "chronos-forecasting": "2.3.1",
+    "transformers": "5.14.1",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  },
+  "E1_hours": 21.41749836114253,
+  "E2_full_hours": 12.916420137333098,
+  "E2_first_three_hours": 7.043565762141307,
+  "E2_downgrade": false
+}

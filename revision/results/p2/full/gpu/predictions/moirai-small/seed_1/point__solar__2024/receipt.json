@@ -1,0 +1,21 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/moirai-small/seed_1/point__solar__2024/artifact.npz",
+  "artifact_sha256": "a306f02dfbbbf136f9fb47ed62e1ee6b5e85ce6d8ca21eee82f6e057a012c0d2",
+  "completed_at": "2026-12-06T06:00:40.595825+00:00",
+  "csv": "revision/results/p2/full/gpu/results_extended/moirai-small/seed_1/moirai-small_solar_2024_raw.csv",
+  "csv_sha256": "7b984acb68d4c165828b0d2b354cfea12f6ddaae46f8dcf2de1a7766e72433db",
+  "domain": "point",
+  "inference_seconds": 131.96883958857507,
+  "input_sha256": "a8bf6f1761849c8fd5ea5f6e0294164796dde498821f523cfbe2881c4769a366",
+  "job_id": "point__solar__2024",
+  "metrics_sha256": "1d1aedac96f4e322afd416a87c6ca78673ca87d716be6a40935644de3bcbd737",
+  "model": "moirai-small",
+  "n_windows": 366,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/moirai-small/seed_1/protocol.json",
+  "protocol_sha256": "65000dc49225d0c7c4246de17ce1f8785239ce2b091e9f872103243a180429cd",
+  "seed": 1,
+  "series": "solar",
+  "status": "completed",
+  "year": 2024,
+  "zone": 0
+}

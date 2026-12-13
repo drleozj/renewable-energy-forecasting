@@ -1,0 +1,19 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/moirai-small/seed_1/gefcom__wind__zone2/artifact.npz",
+  "artifact_sha256": "271182687dade11de9a43f35a331c974df28aa22bf729c99a94a56a6170ca856",
+  "completed_at": "2026-12-06T06:23:21.060989+00:00",
+  "domain": "gefcom",
+  "inference_seconds": 9.35316329903435,
+  "input_sha256": "9c8766e51884d74c6c4c750093b72d693320bc42f1079027d6e1942f607409dd",
+  "job_id": "gefcom__wind__zone2",
+  "metrics_sha256": "7a952af76feba462e7ea024aa5d1f5b021cc9a3b972bc10af69085bce25dd81d",
+  "model": "moirai-small",
+  "n_windows": 26,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/moirai-small/seed_1/protocol.json",
+  "protocol_sha256": "65000dc49225d0c7c4246de17ce1f8785239ce2b091e9f872103243a180429cd",
+  "seed": 1,
+  "series": "wind",
+  "status": "completed",
+  "year": 0,
+  "zone": 2
+}

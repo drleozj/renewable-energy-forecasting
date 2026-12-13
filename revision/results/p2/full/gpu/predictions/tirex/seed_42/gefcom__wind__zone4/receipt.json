@@ -1,0 +1,19 @@
+{
+  "artifact": "revision/results/p2/full/gpu/predictions/tirex/seed_42/gefcom__wind__zone4/artifact.npz",
+  "artifact_sha256": "940317dd00793b06ee613e6dab9d221c0edc5cb91cc204d8e2d5abce373476fb",
+  "completed_at": "2026-12-06T05:29:42.828456+00:00",
+  "domain": "gefcom",
+  "inference_seconds": 14.443743517098483,
+  "input_sha256": "9d7b0d3bcb0f9e775646a0cd914e1e98a41181d5bf98680f24400d4070654eb0",
+  "job_id": "gefcom__wind__zone4",
+  "metrics_sha256": "1491acf5f71758ad25adadf431f8b0a189d4de9907681b8c00165426b47dc0f0",
+  "model": "tirex",
+  "n_windows": 30,
+  "protocol_file": "revision/results/p2/full/gpu/predictions/tirex/seed_42/protocol.json",
+  "protocol_sha256": "17823369cb8e2a58a0ba4537d8b18ddcee933e709b84e498e153ea2434107ec1",
+  "seed": 42,
+  "series": "wind",
+  "status": "completed",
+  "year": 0,
+  "zone": 4
+}

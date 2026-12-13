@@ -1,0 +1,50 @@
+# Default configuration for physics-aware wind + solar forecasting
+experiment_name: "physics_aware_full"
+
+model:
+  in_channels: 16
+  hidden_dim: 256
+  lstm_hidden: 128
+  input_len: 24           # 24h ERA5 input
+  forecast_len: 96        # 24h × 15min output
+  n_wind_targets: 5
+  n_solar_targets: 14
+  n_other_targets: 1      # Load
+  grid_shape: [9, 16]
+  dropout: 0.1
+  wind_efficiency: 0.35
+  solar_efficiency: 0.15
+  wind_capacity: 200.0
+  solar_capacity: 500.0
+
+data:
+  era5_dir: "data/raw/era5"
+  elia_dir: "data/raw/elia"
+  input_len: 24           # 24 hours of ERA5 history
+  forecast_len: 96        # 24h ahead (96 × 15min)
+  forecast_horizon_offset: 0
+  batch_size: 64
+  num_workers: 4
+
+loss:
+  lambda_tier1: 0.1
+  lambda_tier2: 0.05
+  lambda_tier3: 0.2
+  lambda_crps: 0.1
+  extreme_wind_percentile: 95.0
+  extreme_solar_percentile: 95.0
+  extreme_tcc_threshold: 0.8
+  use_crps: true
+
+training:
+  epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  lr_scheduler_patience: 10
+  lr_scheduler_factor: 0.5
+  early_stopping_patience: 20
+  gradient_clip_val: 1.0
+  log_every: 50
+  val_every: 1
+  save_dir: "checkpoints"
+  device: "cuda"

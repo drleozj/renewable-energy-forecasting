@@ -1,0 +1,11 @@
+{
+  "model": "chronos2",
+  "n_days": 31,
+  "num_samples": 500,
+  "pinball_dec": 4.6086036692497405,
+  "pinball_dec_baseline": 8.534242054958183,
+  "pinball_skill": 0.4599867639596352,
+  "sec_per_window": 0.03604801023010946,
+  "track": "price",
+  "zone": 1
+}

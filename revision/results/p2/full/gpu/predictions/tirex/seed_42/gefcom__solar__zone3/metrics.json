@@ -1,0 +1,11 @@
+{
+  "model": "tirex",
+  "n_days": 30,
+  "num_samples": 500,
+  "pinball_dec": 0.01641174001737049,
+  "pinball_dec_baseline": 0.021594266589506174,
+  "pinball_skill": 0.2399954891107139,
+  "sec_per_window": 0.48807895312978267,
+  "track": "solar",
+  "zone": 3
+}

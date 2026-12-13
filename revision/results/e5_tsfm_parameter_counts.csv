@@ -1,0 +1,5 @@
+model,parameter_count,parameter_millions,trainable_parameter_count,n_unique_parameter_objects,module_class,checkpoint,method,torch_version
+chronos-small,46154240,46.15424,46154240,131,ChronosModel,~\.cache\huggingface\hub\models--amazon--chronos-t5-small\snapshots\a971ba21945c4f1796b17a91fe69214b5f4ad472,sum unique registered Parameter.numel; tied weights counted once,2.13.0+cpu
+chronos-base,201374976,201.374976,201374976,257,ChronosModel,~\.cache\huggingface\hub\models--amazon--chronos-t5-base\snapshots\ad294eaacead15db499b740ea4122266dd2a81a2,sum unique registered Parameter.numel; tied weights counted once,2.13.0+cpu
+bolt-small,47718016,47.718016,47718016,143,ChronosBoltModelForForecasting,~\.cache\huggingface\hub\models--amazon--chronos-bolt-small\snapshots\772f3d25d38aec6d914c8949dab4462e2d46f5d8,sum unique registered Parameter.numel; tied weights counted once,2.13.0+cpu
+bolt-base,205292928,205.292928,205292928,269,ChronosBoltModelForForecasting,~\.cache\huggingface\hub\models--amazon--chronos-bolt-base\snapshots\5d9f166d69f47aef3401367a7b842e78fe97b121,sum unique registered Parameter.numel; tied weights counted once,2.13.0+cpu

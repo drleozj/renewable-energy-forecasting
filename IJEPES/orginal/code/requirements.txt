@@ -1,0 +1,14 @@
+torch>=2.5.0
+torchvision
+xarray
+netCDF4
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+tqdm
+einops
+tensorboard
+chronos-forecasting
+timesfm>=2.0

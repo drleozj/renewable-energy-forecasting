@@ -1,0 +1,6 @@
+line,claim,status,finding,evidence_file
+868,bit-identical normalized predictions for Bolt and TimesFM on every window,NO,Bolt 16 full-series/year arrays: 0 identical; max abs difference 0.00208527744. TimesFM full instnorm arrays absent.,revision/results/e5_normalization_checks.csv
+1082,solar K=30 small consistent gains,NO,"Three model gains: [{'model': 'chronos-small', 'improvement_pct': 5.574905860075452}, {'model': 'bolt-small', 'improvement_pct': 2.8802899799157844}, {'model': 'timesfm25', 'improvement_pct': -0.5739833947398187}]",revision/results/e5_fewshot_recomputed.csv
+887,2-week context adds at most three skill points,qualified,Upper bound passes: maximum gain 0.021143620; only 4/6 curves are monotonic. One-week narrative endpoints mix 168 h and 336 h.,revision/results/e5_context_checks.csv
+790,"TimesFM 7/10 positive wind zones, sign test not significant",NO,After baseline repair: 9/10 positive zones; two-sided binomial sign-test p=0.021484375. Independence of wind zones is an additional inferential assumption.,revision/results/e5_gefcom_recomputed.csv
+750,blend safe to deploy as a default,overgeneralized_from_non_significance,Non-significant change is not a non-inferiority or operational-safety demonstration.,IJEPES/orginal/code/data/results_extended/summary_blend.csv

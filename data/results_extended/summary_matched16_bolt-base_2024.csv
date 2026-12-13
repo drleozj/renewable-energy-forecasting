@@ -1,5 +1,0 @@
-tag,n_days,rmse,sec_total
-bolt-base_solar_2024_matched16,366,733.232358856256,11.9
-bolt-base_wind_2024_matched16,366,767.4655842882694,4.8
-bolt-base_wind_total_2024_matched16,366,1241.17151920141,4.4
-bolt-base_load_2024_matched16,366,394.9414612277282,4.8
